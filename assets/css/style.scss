@@ -260,8 +260,7 @@ button:hover { background: var(--surface-grey); }
 /* Opening paragraph under a page heading */
 .lede { margin-bottom: 1.25rem; }
 
-/* Latest announcement (_includes/announcement.html and the older
-   start-banner.html / end-banner.html includes). Red marks what is current. */
+/* Latest announcement (_includes/announcement.html). Red marks what is current. */
 .announcement {
   background: var(--surface-grey);
   border-left: 4px solid var(--casa-red);

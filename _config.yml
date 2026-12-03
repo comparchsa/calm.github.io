@@ -22,17 +22,10 @@ include:
 exclude:
   - README.md
   - MAINTAINING.md
-  - WEBSITE_REVAMP_PROGRESS.md
   - SECURITY.md
   - LICENSE
-  - docs
-  - script
   - Gemfile
   - Gemfile.lock
-  - jekyll-theme-minimal.gemspec
-  - thumbnail.png
-  - .rubocop.yml
-  - .travis.yml
   - .sass-cache
   - vendor
   - node_modules
