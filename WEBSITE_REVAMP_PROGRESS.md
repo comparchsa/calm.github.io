@@ -73,8 +73,6 @@ Screenshots and review material are kept outside the repo in
 ## Open questions
 - Whether info@comparchsa.org (in `SECURITY.md`) still reaches CASA. Its domain has a mail forwarder
   (NearlyFreeSpeech), but it could not be tested from this machine; Khyati is checking.
-- `pages/redir.md` + `assets/js/redir.js` + `_layouts/redir.html`: 2022 short-link helper whose only
-  mapping (`?dest=panel-may-2022`) points to a page that never existed in this repo. Delete or keep.
 - Exact day for the 2026–2027 conclusion and 2027–2028 start (month is known).
 - Past committee years (optional; names only for now).
 
@@ -176,7 +174,10 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
   Timeline scenarios rebuilt from the current code: 21/21 checks pass.
 - Final review page (Phases 4 and 5): https://claude.ai/artifact/RijVdWZqDQmTrCUAmi1skg. Screenshots are in
   `calm_revamp_review/screenshots/phase5/`.
-- Old committee photos: kept (decision 13). Redirect helper: see open questions.
+- Old committee photos: kept (decision 13). The 2022 short-link helper (`pages/redir.md`, `redir.js`,
+  `_layouts/redir.html`) was deleted: its only mapping pointed to a page that never existed in this repo.
+  The `/pages/events.html` redirect stays.
+- CASA on LinkedIn added to the footer and to Resources, Community (Khyati, 2026-12-03).
 
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
@@ -186,3 +187,4 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
 - Phase 4: Announcements, Resources and FAQs, plus Phase 3 feedback (photo crop, mentorship length).
 - Phase 5: validation, cleanup and maintainer docs.
 - Follow-up: AoE deadline, March–February cycle wording, past-research sentence removed.
+- Follow-up 2: removed the 2022 redirect helper; added CASA on LinkedIn.
