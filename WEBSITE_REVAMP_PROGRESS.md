@@ -46,8 +46,9 @@ Screenshots and review material are kept outside the repo in
 ## Decisions (Khyati, 2026-12-03)
 1. Cycle names are **CALM 2026–2027** and **CALM 2027–2028**. 2027–2028 sign-ups start December 2026
    and close **January 15, 2027** (changed from December 23, 2026 on 2026-12-03). Matching is around **February 2027**.
-2. Current committee: Khyati Kiyawat (details to come; placeholder for now) and Haiyue Ma
-   (Princeton University, from sigarch.org/casa). Everyone in `members.yaml` moves to Past.
+2. Current committee: **Khyati Kiyawat, Chair** (University of Virginia, https://khyatikiyawat.github.io/),
+   the only current member. Everyone else, including Haiyue Ma, is a past member, listed by name only
+   with no photos (changed 2026-12-03).
 3. Mentors include senior PhD students. Mentees include industry engineers.
 4. Existing FAQ policies stay as written (two-track wording is still removed).
 5. Contact: `mailto:comparchsa@gmail.com`.
@@ -57,10 +58,15 @@ Screenshots and review material are kept outside the repo in
    `/pages/events/calm-kickoff.html`, because the 2023 SIGARCH post links to it.
 9. 2027–2028 sign-up forms (live, verified 2026-12-03): mentor https://forms.gle/nzhvodLj1AWBwMiq7,
    mentee https://forms.gle/bSGggGFEvXvQoPi5A. Registration status: **open** until 2027-01-15.
+10. 2026–2027 ends in **February 2027**; 2027–2028 begins around **March 2027**.
+11. Committee photo: `Khyati.jpg` from the three provided, cropped to 300×375. Location (GPS) and other
+    metadata were removed. The old photos in `assets/img/committee-membs/` are unused but kept until Phase 5.
 
 ## Open questions
 - Closing time zone for January 15, 2027 (for example AoE), if the forms state one.
-- 2026–2027 conclusion date and 2027–2028 start date, when known.
+- Exact day for the 2026–2027 conclusion and 2027–2028 start (month is known). Mentorship period end date for 2027–2028.
+- Whether the Google Forms still say December 23 (only Khyati can edit them), and whether matching is still around February.
+- Past committee years (optional; names only for now).
 
 ## Phase 1: shared visual foundation (done 2026-12-03, awaiting approval)
 - `_layouts/default.html` now uses `_includes/header.html` and `_includes/footer.html`. It has semantic header/nav/main/footer and a skip link.
@@ -95,7 +101,23 @@ Screenshots and review material are kept outside the repo in
   set to 2027-03-15); all checks pass. No test dates are in the repo.
 - Review page: https://claude.ai/artifact/WRG83utfJVGfML2Dv9GpFH. Screenshots are in `calm_revamp_review/screenshots/phase2/`.
 
+## Phase 3: Participation and Committee pages (done 2026-12-03, awaiting approval)
+- `pages/participate.md` is one page: an intro, the current cycle's registration status and key dates, then
+  For mentors and For mentees (who can take part, matching and waitlist, expectations, time commitment,
+  what to do if something changes) and a sign-up line for each. All text comes from the FAQ, the 2023
+  participation post and Khyati's answers; no track wording.
+- New `_includes/cycle-dates.html` lists the current cycle's milestones and `date_label`s from `program.yml`,
+  so the Participation dates and the timeline cannot disagree.
+- `_data/committee.yml` replaces `members.yaml` (deleted). `current` entries show photo, role, affiliation and
+  website. `past` is a name list sorted by last name with optional years. The four PLTea template names
+  (Aviral Goel, Rachit Nigam, Paulette Koronkevich, Lucy Menon) from the first commit were not carried over.
+- `program.yml`: 2026–2027 conclusion "Feb 2027" (slot 7), 2027–2028 "Program begins" "Around Mar 2027".
+- Tests: build OK; no horizontal overflow on Home, Participation and Committee at 1440/1024/768/375/320;
+  one h1 each; heading order h1 > h2 > h3; aria-current correct; jump links resolve; photo loads.
+- Screenshots are in `calm_revamp_review/screenshots/phase3/`.
+
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
 - Phase 1: shared foundation, commit `0ef8d97`.
 - Phase 2: homepage and timeline, commit `8ce6095` (review link added in a follow-up commit).
+- Phase 3: Participation and Committee pages.

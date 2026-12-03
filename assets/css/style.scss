@@ -446,30 +446,65 @@ details > div {
   padding: 0.6em 0.9em 0.75em;
 }
 
-/* Committee directory (layout is revisited in Phase 3) */
-.member-profiles-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-  gap: 1.25rem 1.5rem;
+/* Key dates and jump links (Participation page) */
+.key-dates {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25em;
+  max-width: 34rem;
+  border-top: 1px solid var(--rule);
+}
+.key-dates li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.4em 0;
+  margin: 0;
+  border-bottom: 1px solid var(--rule);
+}
+.key-dates-what { color: var(--heading); }
+.key-dates-when { color: var(--muted); }
+.page-jump {
+  font-size: var(--size-small);
+  padding: 0.5em 0.9em;
+  background: var(--surface-grey);
+}
+
+/* Committee page (pages/committee.md, data in _data/committee.yml) */
+.directory {
+  list-style: none;
+  padding: 0;
   margin: 0 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1.25rem 2rem;
 }
-.member-profiles-grid > a {
-  color: var(--text);
-  text-decoration: none;
+.directory-entry {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
 }
-.member-profiles-grid > a:hover .member-name { text-decoration: underline; }
-.member-photo {
-  display: block;
+.directory-photo {
+  flex: none;
   width: 120px;
-  height: 140px;
+  height: 150px;
   object-fit: cover;
   background: var(--surface-grey);
 }
-.member-name {
-  margin-top: 0.4em;
-  font-size: var(--size-small);
-  color: var(--heading);
+.directory-text p { margin: 0 0 0.2em; }
+.directory-name { font-weight: 700; color: var(--heading); }
+.directory-role { color: var(--text); }
+.directory-affil { color: var(--muted); font-size: var(--size-small); }
+.name-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  columns: 3 12rem;
+  column-gap: 2rem;
 }
+.name-list li { margin: 0; padding: 0.15em 0; break-inside: avoid; }
+.name-years { color: var(--muted); font-size: var(--size-small); }
 
 /* Event pages */
 .event-header { margin-bottom: 1em; }

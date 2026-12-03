@@ -76,12 +76,13 @@ cycles:
         short_title: "Mentorship period"
         status: ongoing
         slot: 3
-        span: 5
+        span: 4
       - id: conclusion
         title: "Program conclusion"
         short_title: "Conclusion"
+        date_label: "Feb 2027"
         status: upcoming
-        slot: 8
+        slot: 7
         span: 1
 
   - id: "2027-28"
@@ -113,6 +114,7 @@ cycles:
       - id: begins
         title: "Program begins"
         short_title: "Program begins"
+        date_label: "Around Mar 2027"
         status: upcoming
         slot: 8
         span: 1
