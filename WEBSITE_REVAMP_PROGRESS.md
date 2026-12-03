@@ -114,10 +114,10 @@ Screenshots and review material are kept outside the repo in
 - `program.yml`: 2026–2027 conclusion "Feb 2027" (slot 7), 2027–2028 "Program begins" "Around Mar 2027".
 - Tests: build OK; no horizontal overflow on Home, Participation and Committee at 1440/1024/768/375/320;
   one h1 each; heading order h1 > h2 > h3; aria-current correct; jump links resolve; photo loads.
-- Screenshots are in `calm_revamp_review/screenshots/phase3/`.
+- Review page: https://claude.ai/artifact/JRWKTvnNKCq4QAQ2UPJJQ2. Screenshots are in `calm_revamp_review/screenshots/phase3/`.
 
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
 - Phase 1: shared foundation, commit `0ef8d97`.
 - Phase 2: homepage and timeline, commit `8ce6095` (review link added in a follow-up commit).
-- Phase 3: Participation and Committee pages.
+- Phase 3: Participation and Committee pages, commit `e920ffa` (review link added in a follow-up commit).
