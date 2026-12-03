@@ -155,11 +155,7 @@ Merging it publishes the site within a few minutes. The custom domain is set by 
 
 ## Other notes
 
-- Repository-only files (this guide, `README.md`, `docs/`, `script/` and others) are
-  listed under `exclude:` in `_config.yml` so they are not published.
+- Repository-only files (this guide, `README.md`, `SECURITY.md` and others) are listed
+  under `exclude:` in `_config.yml` so they are not published.
 - `/pages/events.html` is a redirect page (`layout: redirect`, `redirect_to:`). Use the
   same two lines to redirect any page that moves.
-- `assets/js/time-fmt-local.js` shows event times in the visitor's time zone. It is not
-  loaded at the moment; add
-  `<script src="{{ '/assets/js/time-fmt-local.js' | relative_url }}"></script>` to a page
-  that needs it, and see `README.md` for the markup.
