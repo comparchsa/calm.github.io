@@ -166,6 +166,8 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
   Expand/Collapse all works; /pages/events.html redirects; deadline and form links match on Home,
   Participation and Announcements; no track wording, stale forms or placeholder text.
   Timeline scenarios rebuilt from the current code: 21/21 checks pass.
+- Final review page (Phases 4 and 5): https://claude.ai/artifact/RijVdWZqDQmTrCUAmi1skg. Screenshots are in
+  `calm_revamp_review/screenshots/phase5/`.
 - Left for Khyati: 10 old committee photos in `assets/img/committee-membs/` are no longer shown but are
   still public at their URLs (delete or keep); `pages/redir.md` + `redir.js` point at an event page that
   no longer exists (harmless; delete or keep).
