@@ -21,7 +21,7 @@ community. See <a href="#for-mentors">For mentors</a> and <a href="#for-mentees"
 
 <details>
 <summary>How long is "long-term"?</summary>
-<p>Mentorships last one year. Mentors and mentees decide together how often to meet; on the sign-up
+<p>Mentorships last one year: each CALM cycle runs from March to the following February. Mentors and mentees decide together how often to meet; on the sign-up
 form, mentors choose a frequency such as once a month, once every two months or once a quarter.
 (The pilot program lasted six months.)</p>
 </details>
@@ -30,9 +30,8 @@ form, mentors choose a frequency such as once a month, once every two months or 
 <summary>How does CALM differ from other programs in the computer architecture community?</summary>
 <p>Existing programs tend to serve particular groups, such as CWIDCA for underrepresented groups,
 uArch for undergraduates starting computer architecture research and yArch for early-year PhD
-students, or take place only during a conference, such as MaSA/MaSS. Our past research showed that
-most attendees of these programs would prefer longer-term mentoring, which is the main motivation
-for CALM. A CALM mentorship lasts a year, which typically spans four major conferences in our
+students, or take place only during a conference, such as MaSA/MaSS. CALM was started to offer
+long-term mentoring that gives continuing support beyond a single conference. A CALM mentorship lasts a year, which typically spans four major conferences in our
 community.</p>
 </details>
 

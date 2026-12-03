@@ -47,7 +47,7 @@ timeline:
   axis_end:
 
 next_milestone:
-  title: "CALM 2027–2028 sign-ups close January 15, 2027"
+  title: "CALM 2027–2028 sign-ups close January 15, 2027 (AoE)"
   text: "Mentor and mentee sign-up forms are open now."
   link: /pages/participate.html
   link_text: "How to participate"
@@ -94,11 +94,12 @@ cycles:
       mentee_form: "https://forms.gle/bSGggGFEvXvQoPi5A"
       opens:                  # opened December 2026 (exact day not recorded)
       closes: 2027-01-15
+      closes_tz: "AoE"        # optional time zone shown after the date (AoE = Anywhere on Earth)
     milestones:
       - id: signups
         title: "Mentor and mentee sign-ups"
         short_title: "Sign-ups"
-        date_label: "Until Jan 15, 2027"
+        date_label: "Until Jan 15, 2027 (AoE)"
         status: open
         slot: 5
         span: 2
@@ -121,7 +122,7 @@ cycles:
       - id: mentorship
         title: "Mentorship period"
         short_title: "Mentorship period"
-        date_label: "Lasts one year"
+        date_label: "One year, March to February"
         status: upcoming
         slot: 9
         span: 2

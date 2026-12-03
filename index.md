@@ -33,8 +33,8 @@ CASA launched CALM in 2021. The 2026 cycle was the largest so far, with 51 mento
 2. The CALM committee matches mentors and mentees, taking into account their backgrounds,
    interests and preferences.
 3. Each pair gets in touch and agrees on how often to meet and what to discuss.
-4. Pairs continue their conversations throughout the program cycle. The committee is available
-   if questions or problems come up.
+4. Pairs continue their conversations throughout the program cycle, which runs from March to the
+   following February. The committee is available if questions or problems come up.
 
 We try to find a good match for everyone, but we cannot guarantee a match for every applicant.
 Mentees who are not matched right away stay on a waitlist as new mentors sign up.

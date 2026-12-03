@@ -64,8 +64,17 @@ Screenshots and review material are kept outside the repo in
     (3:4, 300×400, shown at 120×160). Location (GPS) and other
     metadata were removed. The old photos in `assets/img/committee-membs/` are unused but kept until Phase 5.
 
+12. Sign-ups close **January 15, 2027 AoE** (`closes_tz: "AoE"` in `program.yml`). Each CALM cycle runs
+    **March to the following February**; 2027–2028 mentorship label "One year, March to February".
+13. Keep the old committee photos in `assets/img/committee-membs/` (Khyati, 2026-12-03).
+14. FAQ "Our past research showed…" sentence removed (its only source, a Google Drive PDF added in
+    commit a06c3fd in 2022, returns 404); replaced with the motivation stated in the 2023 SIGARCH call.
+
 ## Open questions
-- Closing time zone for January 15, 2027 (for example AoE), if the forms state one.
+- Whether info@comparchsa.org (in `SECURITY.md`) still reaches CASA. Its domain has a mail forwarder
+  (NearlyFreeSpeech), but it could not be tested from this machine; Khyati is checking.
+- `pages/redir.md` + `assets/js/redir.js` + `_layouts/redir.html`: 2022 short-link helper whose only
+  mapping (`?dest=panel-may-2022`) points to a page that never existed in this repo. Delete or keep.
 - Exact day for the 2026–2027 conclusion and 2027–2028 start (month is known).
 - Past committee years (optional; names only for now).
 
@@ -139,11 +148,10 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
 
 ### Policies for committee review (kept from the FAQ, not verified against current practice)
 - "Only the CALM committee has access to any information collected" (privacy).
-- "Our past research showed that most attendees would prefer longer-term mentoring": source PDF is gone.
 - "In the future, we also hope to support junior faculty."
 - Mentees "should not expect" detailed research advice or draft reviews.
 - CASA's 2026 SIGARCH post describes mentors as "non-students" and CALM as running January–December with
-  sign-ups in late November/December; the site follows Khyati's decisions (senior PhD mentors; Feb/Mar).
+  sign-ups in late November/December; the site follows Khyati's decisions (senior PhD mentors; March to February).
 - Sources disagree on when the pilot ran (2021 kickoff; 2022 six-month pilot; 2023 call says 2022–2023),
   so the FAQ says only "the pilot program lasted six months".
 
@@ -168,9 +176,7 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
   Timeline scenarios rebuilt from the current code: 21/21 checks pass.
 - Final review page (Phases 4 and 5): https://claude.ai/artifact/RijVdWZqDQmTrCUAmi1skg. Screenshots are in
   `calm_revamp_review/screenshots/phase5/`.
-- Left for Khyati: 10 old committee photos in `assets/img/committee-membs/` are no longer shown but are
-  still public at their URLs (delete or keep); `pages/redir.md` + `redir.js` point at an event page that
-  no longer exists (harmless; delete or keep).
+- Old committee photos: kept (decision 13). Redirect helper: see open questions.
 
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
@@ -179,3 +185,4 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
 - Phase 3: Participation and Committee pages, commit `e920ffa` (review link added in a follow-up commit).
 - Phase 4: Announcements, Resources and FAQs, plus Phase 3 feedback (photo crop, mentorship length).
 - Phase 5: validation, cleanup and maintainer docs.
+- Follow-up: AoE deadline, March–February cycle wording, past-research sentence removed.

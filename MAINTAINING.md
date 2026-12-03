@@ -22,6 +22,9 @@ look complete; leave it out until it is confirmed.
 
 ## 1. Update the annual program cycle
 
+Each CALM cycle runs from March to the following February: sign-ups open around December,
+matching happens around February, and mentorships start in March.
+
 In `_data/program.yml`, under `cycles:`:
 
 1. Copy the newest cycle block and paste it below. Change `id` (for example `"2028-29"`),
@@ -34,7 +37,8 @@ In `_data/program.yml`, under `cycles:`:
 ## 2. Update registration dates
 
 In the cycle's `registration:` block, set `closes: 2028-01-15`. The closing date appears
-automatically on Home, Participation and the current announcement. Also update the
+automatically on Home, Participation and the current announcement. `closes_tz:` (for
+example `"AoE"`, Anywhere on Earth) is shown after the date if set. Also update the
 sign-ups milestone's `date_label` (for example `"Until Jan 15, 2028"`) and, if used, its
 `end:` date.
 
