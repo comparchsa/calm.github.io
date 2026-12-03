@@ -22,7 +22,7 @@ cycle, see <a href="{{ '/pages/participate.html' | relative_url }}">Participatio
 {%- for a in site.data.announcements %}
 {%- if a.current == true -%}{%- continue -%}{%- endif %}
   <li class="news-item">
-    <p class="news-meta"><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: "%B %-d, %Y" }}</time>{% if a.label %} · {{ a.label }}{% endif %}</p>
+    <p class="news-meta"><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: "%B %-d, %Y" }}</time>{% if a.label %} ({{ a.label }}){% endif %}</p>
     <h3>{{ a.title }}</h3>
     {{ a.body | markdownify }}
   </li>

@@ -409,7 +409,7 @@ p.tl-here-text {
   .tl-row .tl-title { color: var(--heading); }
   .tl-row .tl-title a { color: var(--casa-blue); }
   .tl-row .tl-status, .tl-row .tl-date { display: inline; color: var(--muted); }
-  .tl-row .tl-date::before { content: " · "; }
+  .tl-row .tl-date::before { content: ", "; }
   .tl-bar { grid-row: 1; height: 1.1rem; border: 1px solid; }
   .tl-row.tl-done .tl-bar { background: var(--surface-grey-2); border-color: #b5b5b5; }
   .tl-row.tl-now .tl-bar { background: var(--casa-blue); border-color: var(--casa-blue); }
