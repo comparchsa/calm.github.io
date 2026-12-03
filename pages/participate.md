@@ -1,5 +1,5 @@
 ---
-title: "Participate"
+title: "Participation"
 layout: default
 categories: "navigation"
 order: 5

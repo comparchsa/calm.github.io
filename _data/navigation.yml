@@ -1,0 +1,15 @@
+# Main navigation, shown in this order in the header of every page.
+# `url` is the page's address relative to the site root. To add a tab, add an
+# entry; to rename a tab, change `title` only (the page's address stays the same).
+- title: Home
+  url: /
+- title: Participation
+  url: /pages/participate.html
+- title: Announcements
+  url: /pages/announcements.html
+- title: Committee
+  url: /pages/committee.html
+- title: Resources
+  url: /pages/resources.html
+- title: FAQs
+  url: /pages/faqs.html

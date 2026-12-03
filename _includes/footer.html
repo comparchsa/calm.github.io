@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Computer Architecture Long-term Mentorship Program (CALM)</strong>, an initiative of the
+      <a href="https://www.sigarch.org/casa/">Computer Architecture Student Association (CASA)</a>.</p>
+    <p>Contact: <a href="mailto:comparchsa@gmail.com">comparchsa@gmail.com</a></p>
+    <ul class="footer-links">
+      {%- for item in site.data.footer_links -%}
+      {%- if item.active -%}
+      <li><a href="{{ item.link }}">{{ item.name }}</a></li>
+      {%- endif -%}
+      {%- endfor -%}
+    </ul>
+    <p class="footer-copy">&copy; {{ site.time | date: '%Y' }} Computer Architecture Student Association</p>
+  </div>
+</footer>

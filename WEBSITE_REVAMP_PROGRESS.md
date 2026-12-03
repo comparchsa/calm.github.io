@@ -1,0 +1,80 @@
+# CALM website revamp: progress
+
+Branch: `website-revamp` (from `main` at `fe2e971`). Nothing is pushed or deployed.
+Screenshots and review material are kept outside the repo in
+`/p/pimtransformers/khyati/calm_revamp_review/`.
+
+## Phase 0: inspection and branding audit (done 2026-12-03, awaiting approval)
+
+### Stack and deployment
+- Jekyll site served by GitHub Pages from `main`. `CNAME` is `www.comparchmentoring.org`.
+  The repo has no `.github/workflows`, and `.travis.yml` is a leftover from the template.
+- The theme is `jekyll-theme-minimal`, but every layout and the stylesheet are local
+  overrides (`_layouts/default.html`, `assets/css/style.scss`). Font Awesome 4.7 is loaded
+  from cdnjs only for the two footer icons. GoatCounter analytics is in the head.
+- The local build works with Jekyll 3.10 (the version GitHub Pages runs), installed outside the repo.
+- Nav items come from pages with `categories: navigation`. Their URLs are rebuilt from page titles,
+  so renaming a page breaks its link. Nav items are `div onclick`, so they are not keyboard-reachable.
+  The hamburger shows at every width up to 1600 px.
+
+### Verified CASA branding
+| Token | Value | Source |
+|---|---|---|
+| CASA blue | `#2274a5` | Measured pixels of `assets/img/logo.jpg`, the old CASA site's `images/logo.png`, and the CASA avatar. It also equals `colors.theme` in `_config.yml`. 5.11:1 on white. |
+| CASA blue, dark | `#006699` | `colors.theme-dark` in `_config.yml`, the existing link hover. 6.25:1 on white. |
+| CASA red (logo accent) | `#af1b3f` | Measured logo pixels, drawn at alpha 230. 6.88:1 on white. |
+| Body text | `#424242` | Computed body colour on sigarch.org/casa/; also the existing CALM body colour. |
+| Neutral surfaces | `#f2f2f2`, `#eaeaea` | Section backgrounds on sigarch.org/casa/. |
+| Rule | `#e5e5e5` | Existing CALM `hr`/border colour. |
+| Not usable for text | `#668cae` (SIGARCH link blue, 3.54:1), `#54b4eb` (`theme-light`, 2.31:1) | Fail WCAG AA. |
+
+- comparchsa.org redirects to https://sigarch.org/casa/ (a SIGARCH WordPress page). That page uses Source Sans Pro
+  at 16 px for body text and Roboto Condensed for headings. Its nav is horizontal, uppercase, rectangular and on
+  the right, with the logo on the left.
+- CALM self-hosts Noto Sans in `assets/fonts/`.
+
+### Content findings
+- Two-track text in active content: `index.md:22-30` and `pages/faqs.md:112,145-180`.
+- Committee data (`_data/members.yaml`) lists the 2023-era committee, while the homepage names
+  Khyati Kiyawat and Haiyue Ma as organizers. The current committee has to be confirmed.
+- Participate page still shows the 2023 sign-up forms as active and says "currently in its second year".
+- Broken links: FAQ "past research" Drive PDF (404), uArch 2021 (404), Zixuan Wang's site (dead),
+  Akshitha Sriraman's old URL on the kickoff page (dead), and bare `http://comparchsa.org` (no response; https://www works).
+  In addition, `index.md` "email" link has no `mailto:`, and `assets/js/redir.js` maps to a page that does not exist.
+- The FAQ has policies that conflict with or are not stated in current sources (see open questions).
+
+## Decisions (Khyati, 2026-12-03)
+1. Cycle names are **CALM 2026–2027** and **CALM 2027–2028**. 2027–2028 sign-ups start December 2026
+   and close **January 15, 2027** (changed from December 23, 2026 on 2026-12-03). Matching is around **February 2027**.
+2. Current committee: Khyati Kiyawat (details to come; placeholder for now) and Haiyue Ma
+   (Princeton University, from sigarch.org/casa). Everyone in `members.yaml` moves to Past.
+3. Mentors include senior PhD students. Mentees include industry engineers.
+4. Existing FAQ policies stay as written (two-track wording is still removed).
+5. Contact: `mailto:comparchsa@gmail.com`.
+6. Font: **Noto Sans** (option A, approved 2026-12-03). Comparison page: https://claude.ai/artifact/BzPWHANf1k2jKhTTGLcBDx
+7. Name: "Computer Architecture Long-term Mentorship Program (CALM)".
+8. `/pages/events.html` folds into Announcements and Resources and redirects. The kickoff page stays at
+   `/pages/events/calm-kickoff.html`, because the 2023 SIGARCH post links to it.
+9. 2027–2028 sign-up forms (live, verified 2026-12-03): mentor https://forms.gle/nzhvodLj1AWBwMiq7,
+   mentee https://forms.gle/bSGggGFEvXvQoPi5A. Registration status: **open** until 2027-01-15.
+
+## Open questions
+- Closing time zone for January 15, 2027 (for example AoE), if the forms state one.
+- 2026–2027 conclusion date and 2027–2028 start date, when known.
+
+## Phase 1: shared visual foundation (done 2026-12-03, awaiting approval)
+- `_layouts/default.html` now uses `_includes/header.html` and `_includes/footer.html`. It has semantic header/nav/main/footer and a skip link.
+- The menu is read from `_data/navigation.yml`, with real links and `aria-current`. There is no hamburger. On phones it becomes a 3×2 grid (2 columns under 360 px).
+- Footer links are in `_data/footer_links.yml`, which replaces `social.yml`. Contact is comparchsa@gmail.com.
+- `assets/css/style.scss` was rewritten. All tokens are in `:root`, with Noto Sans 400/700 and sizes 21/30/22/18/16/15/14 px. Width is 1100 px.
+- `_config.yml`: the title is the full name with (CALM), and the `colors` block was removed.
+- `assets/img/casa-logo-header.png` is a 2× downscale of `logo.jpg` with no other change.
+- Removed: `nav-bar.js`, `scale.fix.js`, the Font Awesome CDN and the Roboto import.
+- `pages/announcements.md` is a TEMPORARY stub until Phase 4. The participate page title is now "Participation" (same URL).
+- Tests: build OK. There is no horizontal overflow on 7 pages × 4 widths. aria-current, Tab order and focus outline are correct.
+  Home, Participation and Resources have no h1, and the kickoff page has 3. These are content fixes for Phases 2–4.
+- Review page: https://claude.ai/artifact/2PMPkkmHqjq6if8FyJfXWL. Screenshots are in `calm_revamp_review/screenshots/phase1/`.
+
+## Phase log
+- Phase 0: inspection only. Only this file and the branch were added.
+- Phase 1: shared foundation, uncommitted on `website-revamp`.

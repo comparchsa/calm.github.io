@@ -1,7 +1,7 @@
-title: CompArch Mentoring
+title: Computer Architecture Long-term Mentorship Program (CALM)
 
+# Used by jekyll-seo-tag for search engines and link previews.
 logo: /assets/img/logo.jpg
-title-below-logo: true
 
 description:
 show_downloads: false
@@ -10,7 +10,4 @@ theme: jekyll-theme-minimal
 include:
   - pages
 
-colors:
-  theme: 2274a5
-  theme-light: 54b4eb
-  theme-dark: 069
+# Colours and fonts live in assets/css/style.scss (the :root block at the top).
