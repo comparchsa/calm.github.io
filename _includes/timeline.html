@@ -1,0 +1,155 @@
+{%- comment -%}
+  Program timeline, built from _data/program.yml at site build time.
+  Provisional mode places bars by slot/span; dates mode places them by month.
+  Layout and colours are in assets/css/style.scss (section "Program timeline").
+{%- endcomment -%}
+{%- assign prog = site.data.program -%}
+{%- assign tl = prog.timeline -%}
+{%- assign now_s = site.time | date: "%s" | plus: 0 -%}
+
+{%- if tl.mode == "dates" -%}
+  {%- assign ax0 = tl.axis_start | date: "%Y" | plus: 0 | times: 12 -%}
+  {%- assign ax0m = tl.axis_start | date: "%m" | plus: 0 -%}
+  {%- assign ax0 = ax0 | plus: ax0m -%}
+  {%- assign ax1 = tl.axis_end | date: "%Y" | plus: 0 | times: 12 -%}
+  {%- assign ax1m = tl.axis_end | date: "%m" | plus: 0 -%}
+  {%- assign ax1 = ax1 | plus: ax1m -%}
+  {%- assign cols = ax1 | minus: ax0 | plus: 1 -%}
+  {%- assign ny = site.time | date: "%Y" | plus: 0 | times: 12 -%}
+  {%- assign nm = site.time | date: "%m" | plus: 0 -%}
+  {%- assign nd = site.time | date: "%d" | plus: 0 | divided_by: 31.0 -%}
+  {%- assign here_pos = ny | plus: nm | minus: ax0 | plus: nd -%}
+  {%- assign axis_s = tl.axis_start | date: "%s" -%}
+  {%- assign axis_e = tl.axis_end | date: "%s" -%}
+{%- else -%}
+  {%- assign cols = tl.columns | default: 10 -%}
+  {%- assign here_pos = tl.here | default: 1 | minus: 1 -%}
+{%- endif -%}
+{%- assign here_frac = here_pos | times: 1.0 | divided_by: cols -%}
+{%- assign show_here = true -%}
+{%- if here_frac < 0 or here_frac > 1 -%}{%- assign show_here = false -%}{%- endif -%}
+{%- assign now_items = "" -%}
+
+<div class="tl" data-mode="{{ tl.mode | default: 'provisional' }}"{% if tl.mode == "dates" %} data-axis-start="{{ axis_s }}" data-axis-end="{{ axis_e }}"{% endif %} style="--tl-cols: {{ cols }}; --tl-here: {{ here_frac | round: 4 }};">
+  {%- if show_here %}
+  <div class="tl-here{% if here_frac > 0.8 %} tl-here-flip{% endif %}" aria-hidden="true"><span>We are here</span></div>
+  {%- endif -%}
+  {%- if tl.mode == "dates" %}
+  <div class="tl-axis" aria-hidden="true">
+    {%- assign last = cols | minus: 1 -%}
+    {%- for i in (0..last) -%}
+      {%- assign mi = ax0 | plus: i | minus: 1 -%}
+      {%- assign month = mi | modulo: 12 | plus: 1 -%}
+      {%- if month == 1 or i == 0 -%}
+      <span style="grid-column: {{ i | plus: 2 }};">{{ mi | divided_by: 12 }}</span>
+      {%- endif -%}
+    {%- endfor %}
+  </div>
+  {%- endif -%}
+
+  {%- for c in prog.cycles -%}
+  {%- if c.visible == false -%}{%- continue -%}{%- endif -%}
+  {%- assign undated = "" %}
+  <div class="tl-lane">
+    <h3 class="tl-label">{{ c.label }}</h3>
+    <ol class="tl-track">
+      {%- for m in c.milestones -%}
+      {%- if m.visible == false -%}{%- continue -%}{%- endif -%}
+
+      {%- comment -%} Position {%- endcomment -%}
+      {%- if tl.mode == "dates" -%}
+        {%- assign d0 = m.start | default: m.end -%}
+        {%- assign d1 = m.end | default: m.start -%}
+        {%- unless d0 -%}
+          {%- assign undated = undated | append: m.title | append: "|" -%}
+          {%- continue -%}
+        {%- endunless -%}
+        {%- assign c0 = d0 | date: "%Y" | plus: 0 | times: 12 -%}
+        {%- assign c0m = d0 | date: "%m" | plus: 0 -%}
+        {%- assign c0 = c0 | plus: c0m | minus: ax0 | plus: 1 -%}
+        {%- assign c1 = d1 | date: "%Y" | plus: 0 | times: 12 -%}
+        {%- assign c1m = d1 | date: "%m" | plus: 0 -%}
+        {%- assign c1 = c1 | plus: c1m | minus: ax0 | plus: 1 -%}
+        {%- comment -%} Clip to the axis; skip bars entirely outside it {%- endcomment -%}
+        {%- if c1 < 1 or c0 > cols -%}{%- continue -%}{%- endif -%}
+        {%- if c0 < 1 -%}{%- assign c0 = 1 -%}{%- endif -%}
+        {%- if c1 > cols -%}{%- assign c1 = cols -%}{%- endif -%}
+        {%- assign col = c0 -%}
+        {%- assign span = c1 | minus: c0 | plus: 1 -%}
+      {%- else -%}
+        {%- assign col = m.slot | default: forloop.index -%}
+        {%- assign span = m.span | default: 1 -%}
+      {%- endif -%}
+
+      {%- comment -%} Status: override > dates (dates mode) > status {%- endcomment -%}
+      {%- assign st = m.status | default: "upcoming" -%}
+      {%- assign auto = false -%}
+      {%- if tl.mode == "dates" and m.override == nil -%}
+        {%- assign auto = true -%}
+        {%- assign s0 = d0 | date: "%s" | plus: 0 -%}
+        {%- assign s1 = d1 | date: "%s" | plus: 86399 -%}
+        {%- if now_s > s1 -%}{%- assign st = "completed" -%}
+        {%- elsif now_s >= s0 -%}{%- assign st = "ongoing" -%}
+        {%- else -%}{%- assign st = "upcoming" -%}{%- endif -%}
+      {%- endif -%}
+      {%- if m.override -%}{%- assign st = m.override -%}{%- endif -%}
+
+      {%- case st -%}
+        {%- when "completed" -%}{%- assign label = "Completed" -%}{%- assign cls = "done" -%}
+        {%- when "closed" -%}{%- assign label = "Closed" -%}{%- assign cls = "done" -%}
+        {%- when "ongoing" -%}{%- assign label = "Ongoing" -%}{%- assign cls = "now" -%}
+        {%- when "open" -%}{%- assign label = "Open now" -%}{%- assign cls = "now" -%}
+        {%- when "coming-soon" -%}{%- assign label = "Coming soon" -%}{%- assign cls = "next" -%}
+        {%- else -%}{%- assign label = "Upcoming" -%}{%- assign cls = "next" -%}
+      {%- endcase -%}
+      {%- if cls == "now" -%}
+        {%- capture item_text -%}{{ c.label }} {{ m.title | downcase }}{%- endcapture -%}
+        {%- assign now_items = now_items | append: item_text | append: "|" -%}
+      {%- endif %}
+      {%- if tl.mode == "dates" %}
+      <li class="tl-item tl-row tl-{{ cls }}"{% if auto %} data-auto data-start="{{ s0 }}" data-end="{{ s1 }}"{% endif %}>
+        <span class="tl-rowtext">
+          <span class="tl-title">{% if m.link %}<a href="{{ m.link | relative_url }}">{% endif %}{{ m.title }}{% if m.link %}</a>{% endif %}</span>
+          <span class="tl-status">{{ label }}</span>
+          {%- if m.date_label %}<span class="tl-date">{{ m.date_label }}</span>{% endif %}
+        </span>
+        <span class="tl-bar" style="grid-column: {{ col | plus: 1 }} / span {{ span }};" aria-hidden="true"></span>
+      </li>
+      {%- else %}
+      <li class="tl-item tl-{{ cls }}" style="grid-column: {{ col }} / span {{ span }};">
+        <span class="tl-title">
+          {%- if m.link %}<a href="{{ m.link | relative_url }}">{% endif -%}
+          <span class="tl-short">{{ m.short_title | default: m.title }}</span><span class="tl-full">{{ m.title }}</span>
+          {%- if m.link %}</a>{% endif -%}
+        </span>
+        <span class="tl-status">{{ label }}</span>
+        {%- if m.date_label %}<span class="tl-date">{{ m.date_label }}</span>{% endif %}
+      </li>
+      {%- endif -%}
+      {%- endfor %}
+    </ol>
+    {%- if undated != "" %}
+    {%- assign undated_list = undated | split: "|" %}
+    <p class="tl-undated">Not yet scheduled: {{ undated_list | join: ", " }}.</p>
+    {%- endif %}
+  </div>
+  {%- endfor %}
+</div>
+
+{%- assign now_list = now_items | split: "|" %}
+{%- if now_list.size > 0 %}
+<p class="tl-here-text"><strong>We are here:</strong> {{ now_list | join: "; " }}.</p>
+{%- endif %}
+<p class="tl-legend">
+  <span class="tl-legend-item"><span class="tl-key tl-done"></span>Completed</span>
+  <span class="tl-legend-item"><span class="tl-key tl-now"></span>Ongoing or open</span>
+  <span class="tl-legend-item"><span class="tl-key tl-next"></span>Upcoming</span>
+  {%- if tl.mode != "dates" %}<span class="tl-legend-note">Bars show the order of milestones, not exact durations. Dates are added as they are confirmed.</span>{% endif %}
+</p>
+{%- assign nx = prog.next_milestone -%}
+{%- if nx.title %}
+<p class="tl-next-milestone"><strong>Next milestone: {{ nx.title }}.</strong> {{ nx.text }}{% if nx.link %} <a href="{{ nx.link | relative_url }}">{{ nx.link_text | default: "Details" }}</a>{% endif %}</p>
+{%- endif -%}
+{%- if tl.mode == "dates" %}
+<script src="{{ '/assets/js/timeline.js' | relative_url }}" defer></script>
+{%- endif -%}

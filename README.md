@@ -1,9 +1,18 @@
-Checkout the demo here: [suyashmahar.com/jekyll-conf-website](https://suyashmahar.com/jekyll-conf-website/)
-# Simple Conf Website
-Jekyll template for creating simple conference websites. Based on [Minimal
-theme](http://pages-themes.github.io/minimal).
+# CALM website
 
-## Usage
+Source for www.comparchmentoring.org, the website of the Computer Architecture Long-term
+Mentorship Program (CALM), an initiative of the
+[Computer Architecture Student Association (CASA)](https://www.sigarch.org/casa/).
+
+**To update the site, see [MAINTAINING.md](MAINTAINING.md).** Registration, the timeline,
+announcements, the committee and resources are all edited in `_data/*.yml`.
+
+The site started from the [Simple Conf Website](https://suyashmahar.com/jekyll-conf-website/)
+Jekyll template, based on the [Minimal theme](http://pages-themes.github.io/minimal). The
+template's notes on banners and time-zone event links follow.
+
+## Template features
+
 
 ### Creating a banner
 Write the text for the banner between the following tags:  

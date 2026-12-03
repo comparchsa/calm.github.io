@@ -1,0 +1,22 @@
+{%- comment -%}
+  Registration status for the current cycle, from _data/program.yml.
+  Usage: {% include registration-status.html role="mentor" %}
+         role = mentor | mentee | both (default both)
+{%- endcomment -%}
+{%- assign prog = site.data.program -%}
+{%- assign cyc = prog.cycles | where: "id", prog.current_cycle | first -%}
+{%- assign reg = cyc.registration -%}
+{%- assign role = include.role | default: "both" -%}
+{%- if reg.closes -%}{%- assign closes = reg.closes | date: "%B %-d, %Y" -%}{%- else -%}{%- assign closes = "" -%}{%- endif -%}
+{%- case reg.status -%}
+{%- when "open" -%}
+<p class="reg reg-open"><strong>{{ cyc.label }} sign-ups are open{% if closes != "" %} until {{ closes }}{%- if reg.closes_tz %} (<abbr title="Anywhere on Earth">{{ reg.closes_tz }}</abbr>){% endif -%}{% endif %}.</strong>
+{%- if role == "mentor" or role == "both" %}{% if reg.mentor_form %} <a href="{{ reg.mentor_form }}">Mentor sign-up form</a>{% endif %}{% endif -%}
+{%- if role == "both" and reg.mentor_form and reg.mentee_form %} ·{% endif -%}
+{%- if role == "mentee" or role == "both" %}{% if reg.mentee_form %} <a href="{{ reg.mentee_form }}">Mentee sign-up form</a>{% endif %}{% endif -%}
+</p>
+{%- when "coming-soon" -%}
+<p class="reg"><strong>{{ cyc.label }} sign-ups coming soon.</strong></p>
+{%- else -%}
+<p class="reg"><strong>Sign-ups for {{ cyc.label }} are closed.</strong></p>
+{%- endcase -%}

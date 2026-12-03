@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+{%- comment -%}
+  Redirect for a page that has moved. In the old page's front matter set
+  `layout: redirect` and `redirect_to: /new/path.html` (an anchor is allowed).
+{%- endcomment -%}
+{%- assign dest = page.redirect_to | relative_url -%}
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <title>Moved: {{ page.title }}</title>
+  <meta http-equiv="refresh" content="0; url={{ dest }}">
+  <link rel="canonical" href="{{ dest | absolute_url }}">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <p>This page has moved to <a href="{{ dest }}">{{ dest }}</a>.</p>
+</body>
+</html>

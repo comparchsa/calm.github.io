@@ -1,0 +1,128 @@
+# =============================================================================
+# CALM program cycles, registration and the homepage timeline.
+#
+# This one file drives:
+#   - the timeline on the homepage
+#   - the "Next milestone" line under the timeline
+#   - the registration status and sign-up links on Home and Participation
+#   - the sign-up links inside announcements that set `registration_cycle`
+#
+# Common updates
+#   Open registration:   set `registration.status: open` and fill in the form
+#                        links and `closes` date for that cycle.
+#   Close registration:  set `registration.status: closed`. Form links are hidden
+#                        everywhere automatically.
+#   Mark a milestone done: set its `status: completed`.
+#   Move "We are here":  change `timeline.here` (provisional mode).
+#   Add a new cycle:     copy a cycle block, change `id`, `label` and milestones,
+#                        and point `current_cycle` at it when its sign-ups start.
+#   Archive a cycle:     set `visible: false` (it disappears from the timeline
+#                        but stays in this file as a record).
+#
+# Statuses: completed | ongoing | open | upcoming | coming-soon | closed
+#   completed, closed       -> grey bar
+#   ongoing, open           -> solid CASA-blue bar
+#   upcoming, coming-soon   -> dashed outline
+#
+# Dates are written YYYY-MM-DD. Leave a date out when it is not known; never
+# enter a guessed date just to make the timeline look complete.
+# =============================================================================
+
+# Cycle whose registration is shown on Home and Participation.
+current_cycle: "2027-28"
+
+timeline:
+  # provisional: bars are placed by `slot` and `span` on a shared grid of
+  #              `columns` equal slots. Positions show order, not duration.
+  # dates:       bars are placed by `start`/`end` on a month-by-month axis from
+  #              `axis_start` to `axis_end`; statuses without an `override`
+  #              follow the date, and "We are here" follows today's date.
+  mode: provisional
+  columns: 10
+  # Provisional mode only: where the "We are here" line sits, in slots.
+  # 5 means the start of slot 5; 6 the boundary between slots 5 and 6.
+  here: 5
+  # Dates mode only (first day of the first month, last day of the last month):
+  axis_start:
+  axis_end:
+
+next_milestone:
+  title: "CALM 2027–2028 sign-ups close January 15, 2027 (AoE)"
+  text: "Mentor and mentee sign-up forms are open now."
+  link: /pages/participate.html
+  link_text: "How to participate"
+
+cycles:
+  - id: "2026-27"
+    label: "CALM 2026–2027"
+    visible: true
+    registration:
+      status: closed
+    milestones:
+      - id: signups
+        title: "Mentor and mentee sign-ups"
+        short_title: "Sign-ups"
+        status: completed
+        slot: 1
+        span: 1
+      - id: matching
+        title: "Mentor–mentee matching"
+        short_title: "Matching"
+        status: completed
+        slot: 2
+        span: 1
+      - id: mentorship
+        title: "Mentorship period"
+        short_title: "Mentorship period"
+        status: ongoing
+        slot: 3
+        span: 4
+      - id: conclusion
+        title: "Program conclusion"
+        short_title: "Conclusion"
+        date_label: "Feb 2027"
+        status: upcoming
+        slot: 7
+        span: 1
+
+  - id: "2027-28"
+    label: "CALM 2027–2028"
+    visible: true
+    registration:
+      status: open            # coming-soon | open | closed
+      mentor_form: "https://forms.gle/nzhvodLj1AWBwMiq7"
+      mentee_form: "https://forms.gle/bSGggGFEvXvQoPi5A"
+      opens:                  # opened December 2026 (exact day not recorded)
+      closes: 2027-01-15
+      closes_tz: "AoE"        # optional time zone shown after the date (AoE = Anywhere on Earth)
+    milestones:
+      - id: signups
+        title: "Mentor and mentee sign-ups"
+        short_title: "Sign-ups"
+        date_label: "Until Jan 15, 2027 (AoE)"
+        status: open
+        slot: 5
+        span: 2
+        end: 2027-01-15
+        link: /pages/participate.html
+      - id: matching
+        title: "Mentor–mentee matching"
+        short_title: "Matching"
+        date_label: "Around Feb 2027"
+        status: upcoming
+        slot: 7
+        span: 1
+      - id: begins
+        title: "Program begins"
+        short_title: "Program begins"
+        date_label: "Around Mar 2027"
+        status: upcoming
+        slot: 8
+        span: 1
+      - id: mentorship
+        title: "Mentorship period"
+        short_title: "Mentorship period"
+        date_label: "One year, March to February"
+        status: upcoming
+        slot: 9
+        span: 2

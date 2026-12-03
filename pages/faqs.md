@@ -1,224 +1,176 @@
 ---
 title: "FAQs"
 layout: default
-categories: "navigation"
-order: 3
 ---
 
 <script src="{{ 'assets/js/faqs.js' | relative_url }}"></script>
 
-# FAQ
+# Frequently asked questions
 
-<button onClick="openAllDetails(this);">Expand all</button>
+<p class="lede">Can't find your question? Email us at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
 
-## About the Program 
+<button type="button" class="faq-toggle" onclick="openAllDetails(this);">Expand all</button>
+
+## About CALM
 
 <details>
-    <summary>
-        Who is Computer Architecture Long-term Mentoring (CALM) for?
-    </summary>
-    <p>
-    CALM primarily supports researchers and engineers in (or at least highly related
-    to) the community of Computer Architecture. For more details, please check out
-    mentor/mentee FAQs.
-    </p>
+<summary>Who is the Computer Architecture Long-term Mentorship Program (CALM) for?</summary>
+<p>CALM supports researchers and engineers in, or closely related to, the computer architecture
+community. See <a href="#for-mentors">For mentors</a> and <a href="#for-mentees">For mentees</a> below for details.</p>
 </details>
 
 <details>
-    <summary>
-        How long is “long”?
-    </summary>
-    <p>
-        Mentorships last one year (the pilot program lasts 6 months), with mentors and
-        mentees meeting on (approximately) a monthly basis.
-    </p>
-</details>
-<details>
-    <summary>
-        How does CALM differ from other programs in the Computer Architecture community?
-    </summary>
-    <p>
-The existing programs in our committee tend to either cover certain groups of
-people, such as minority groups (e.g., CWIDCA), undergraduate students who have
-just started Computer Architecture research (e.g., uArch), and early-year
-Ph.D. students (e.g., yArch), and/or happens only during a conference (e.g.,
-MaSA/MaSS). As our <a href="https://drive.google.com/file/d/1o9g2WsxZ_oM2xnKSzOWQ80Z-CwQHrMcf/view">past research</a> 
-has shown, the majority of program attendees would prefer longer-term
-mentoring. This is the main motivation behind CALM. Different from the existing
-programs, CALM will last across multiple conferences through its one-year
-duration (typically four major conferences in our community).
-    </p>
-</details>
-<details>
-<summary>How is the signup information managed?</summary>
-<p>
-
-CALM takes special care to manage and protect personal information of both the
-mentors and the mentees. Only the CALM committee has access to any information
-collected. If you have specific concerns, feel free to contact the <a href="{{
-'pages/committee.html' | relative_url }}">co-chairs</a>.
-
-</p>
-</details>
-<details>
-<summary>I am interested in contributing to the committee of CALM. How can I join?</summary>
-<p>
-
-We always welcome new committee members. If you are interested, please reach out
-to the <a href="{{ 'pages/committee.html' | relative_url }}">co-chairs</a>.
-
-</p>
+<summary>How long is "long-term"?</summary>
+<p>Mentorships last one year: each CALM cycle runs from March to the following February. Mentors and mentees decide together how often to meet; on the sign-up
+form, mentors choose a frequency such as once a month, once every two months or once a quarter.</p>
 </details>
 
-<br/>
-
-## Starting the Mentorship
 <details>
-<summary>How can I signup as a mentor or mentee?</summary>
-<p>
-The signup information is available on our <a href="{{ 'pages/participate.html' | relative_url }}">participate page</a>.
-</p>
+<summary>How does CALM differ from other programs in the computer architecture community?</summary>
+<p>Existing programs tend to serve particular groups, such as CWIDCA for underrepresented groups,
+uArch for undergraduates starting computer architecture research and yArch for early-year PhD
+students, or take place only during a conference, such as MaSA/MaSS. CALM was started to offer
+long-term mentoring that gives continuing support beyond a single conference. A CALM mentorship lasts a year, which typically spans four major conferences in our
+community.</p>
+</details>
+
+## Participation and matching
+
+<details>
+<summary>How can I sign up as a mentor or mentee?</summary>
+<p>Sign-up forms and dates for the current cycle are on the
+<a href="{{ '/pages/participate.html' | relative_url }}">Participation</a> page.</p>
 </details>
 
 <details>
 <summary>Can I sign up as both a mentee and a mentor?</summary>
-<p>
-Yes, you are welcome to do so! For example, a senior Ph.D. student can be a mentor for junior students, and at the same time, be a mentee of a more senior person in our community. 
-</p>
-</details>
-
-<br/>
-
-## For Mentors
-<details>
-<summary>Who are the targeted mentors?</summary>
-<p>We welcome mentors from different backgrounds, including (but not limited to) faculty members, industry researchers and engineers, and senior Ph.D. students (e.g., 4th-year and above). Our matching process will take the mentor’s position, expertise, and desired topic into account. </p>
-</details>
-
-
-<details>
-<summary>Who will I be potentially mentoring?</summary>
-<p> Mentors may come from various backgrounds, including (but not limited to) undergraduate, master's, and Ph.D. students, as well as industry engineers. You may specify the type of mentees in the mentor sign-up form. </p>
-</details>
-
-
-<details>
-<summary>As a mentor, what amount of load should I expect?</summary>
-<p>During sign-up, we let mentors select the desired meeting frequency, such as once a month, once every two months, or quarterly. We expect each meeting to be half an hour to one hour. Even though this program is long-term, we expect a minimum load from the mentor’s side in each meeting. </p>
+<p>Yes. For example, a senior PhD student can mentor undergraduate students and, at the same time, be
+mentored by a more senior member of our community.</p>
 </details>
 
 <details>
-<summary>What I can do to best support my mentee?</summary>
-<p>We will encourage your mentee to proactively reach out to you, schedule meetings, and lead the discussions. We would appreciate it if you can answer mentees’ questions, including both research questions and non-technical questions for personal development. Please also note that the research track is not intended to let the mentee work as a research intern or volunteer for the mentor. </p>
+<summary>How are mentors and mentees matched?</summary>
+<p>The CALM committee matches mentees with mentors according to the preferences given on the sign-up
+forms, such as the mentor's position and expertise and the topics each person wants to discuss.
+Please be specific about what you are looking for, so that we can find a good fit.</p>
 </details>
 
 <details>
-<summary>I found my mentee is not responding. What should I do?</summary>
-<p>If you find your mentee is not responding after several emails. You may reach out to us. We are here to help maintain this mentoring relationship. If you have any other concerns or issues regarding this mentorship, do not hesitate to reach out to us. </p>
+<summary>I signed up but have not been matched with a mentor yet. What happens next?</summary>
+<p>If you have not been matched, it does not mean we forgot about you. You are placed on a waitlist,
+and we keep checking it against new mentor sign-ups.</p>
 </details>
 
 <details>
-<summary>I found I can no longer support my mentees (or cannot support all the current mentees). What should I do?</summary>
-<p>We totally understand that you may have limited time. We encourage you to reach out to your mentee first and let them know that you have limited availability (or other reasons). Then, please let us know so that we can keep track of the mentoring status. </p>
+<summary>How is my sign-up information managed?</summary>
+<p>CALM takes care to protect the personal information of mentors and mentees. Only the CALM committee
+has access to the information collected. If you have specific concerns, please
+<a href="mailto:{{ site.email }}">contact the committee</a>.</p>
+</details>
+
+<h2 id="for-mentors">For mentors</h2>
+
+<details>
+<summary>Who can be a mentor?</summary>
+<p>We welcome mentors from different backgrounds, including (but not limited to) faculty members,
+industry researchers and engineers, postdocs, and senior PhD students (for example, fourth year and
+above), who mentor undergraduate students. Our matching takes the mentor's position, expertise and preferred topics into account.</p>
 </details>
 
 <details>
-<summary>Do I need to list my mentee as potential conflicts of interest (e.g., paper review)?</summary>
-<p>We encourage the mentor and mentee to reach an agreement on whether or not to mark each other as potential conflicts of interest. Conflicts of interest highly depend on the scenarios and interactions between the mentor/mentee. Please refer to the specific guidelines outlined by the conference/journal/funding body/etc.  </p>
-</details>
-
-<br/>
-
-## For Mentees
-<details>
-<summary>Who are the targeted mentees?</summary>
-<p>
-Our program aims to support mentees from diverse backgrounds. Targeted mentees
-are primarily students who are interested in (or currently involved in) Computer
-Architecture research and industry researchers/engineers who work in areas
-related to Computer Architecture. In the future, we also aim to support junior
-faculty in our community.
-</p>
+<summary>Who might I be mentoring?</summary>
+<p>Mentees come from various backgrounds, including (but not limited to) undergraduate, master's and
+PhD students, as well as industry engineers. You can say which mentees you would like to work with
+on the mentor sign-up form.</p>
 </details>
 
 <details>
-<summary>I already have an advisor (e.g., Ph.D. thesis advisor), can I still sign up for the research track mentorship as a mentee?</summary>
-<p>
-Yes, the research track does not conflict with your current research. Instead,
-it aims to assist you, in aspects such as brainstorming, getting industry
-vision, and having feedback on your current ideas. Nonetheless, we would still
-encourage you to inform your advisor.
-</p>
+<summary>How much time should I expect to spend?</summary>
+<p>On the sign-up form you choose how often you would like to meet, such as once a month, once every
+two months or once a quarter. We expect each meeting to last half an hour to an hour. Even though
+the program is long-term, we aim to keep the load on mentors light.</p>
 </details>
 
 <details>
-<summary>What I can do to make the most out of this mentorship?</summary>
-<p>
-This mentorship is not intended to be an intern-like relationship (if you sign up for the research track). 
-Instead, the goal is to assist your research, by means of brainstorming, getting industry insights, taking feedback on your current project, etc. 
-During the mentorship, we highly encourage mentees to actively lead the communication, such as reaching
-out to the mentor and asking for a schedule that works for both. For each
-meeting, we encourage you to be well-prepared to best benefit from each meeting
-(e.g., prepare a set of slides and/or questions for discussion).
-</p>
+<summary>What can I do to best support my mentee?</summary>
+<p>We encourage mentees to reach out to you, schedule meetings and lead the discussions. Please answer
+your mentee's questions, both about research and about personal and professional development.
+CALM is not intended to have the mentee work as a research intern or volunteer for the mentor.</p>
 </details>
 
 <details>
-<summary>I joined the research track. What should I expect?</summary>
-<p>
-The research track aims to help the mentee get feedback on the current project, brainstorm new ideas, and/or get new ideas from a mentor in related areas or the industry. Please note that mentors and mentees should reach a mutual agreement about the responsibilities and expectations. In general, the types of things mentees likely cannot expect on include: explicit research advice about their projects, reading the mentees research paper drafts, etc. Some PhD mentors might be willing to do so.
-</p>
+<summary>Do I need to list my mentee as a conflict of interest (for example, for paper reviews)?</summary>
+<p>We encourage mentors and mentees to agree on whether to mark each other as potential conflicts of
+interest. Conflicts depend on the situation and on the interactions between mentor and mentee, so
+please follow the guidelines of the specific conference, journal or funding body.</p>
+</details>
+
+<h2 id="for-mentees">For mentees</h2>
+
+<details>
+<summary>Who can be a mentee?</summary>
+<p>CALM aims to support mentees from diverse backgrounds: mainly students who are interested in, or
+already working in, computer architecture research, and industry researchers and engineers who work
+in related areas. In the future, we also hope to support junior faculty in our community.</p>
 </details>
 
 <details>
-<summary>I joined the personal development track. What help should I expect from my mentor?</summary>
-<p>
-The personal development track covers non-technical aspects, such as graduate
-school application, industry or academia job hunting, career planning, family
-planning, concerns as a member of an underrepresented group. If you are seeking
-help in this track, please be specific about your needs to help our committee
-find a best-fit mentor.
-</p>
+<summary>I already have an advisor (for example, a PhD thesis advisor). Can I still sign up as a mentee?</summary>
+<p>Yes. CALM does not conflict with your current research. Instead, it can help with brainstorming,
+getting an industry perspective and feedback on your current ideas. We encourage you to let your
+advisor know.</p>
 </details>
 
 <details>
-<summary>I found my mentor is not responding. What should I do?</summary>
-<p>
-First of all, please understand that mentors are usually senior researchers who
-are usually very busy. If you find your mentor is not responding after several
-emails, you may reach out to us. We are here to help maintain this mentoring
-relationship. If you have any other concerns or issues regarding this
-mentorship, do not hesitate to reach out to us.
-</p>
+<summary>What can I expect from my mentor?</summary>
+<p>Depending on what you are looking for, a mentor can give feedback on your current project, help you
+brainstorm new ideas, and share the view from related areas or from industry. Mentors can also help
+with non-technical topics, such as graduate school applications, job hunting in industry or academia,
+career planning, family planning, and concerns as a member of an underrepresented group.</p>
+<p>Mentors and mentees should agree on responsibilities and expectations. In general, mentees should
+not expect detailed research advice on their projects or reviews of their paper drafts, although some
+PhD-student mentors may be willing to do so.</p>
 </details>
 
 <details>
-<summary>I would like to end my mentorship earlier (e.g., found a job). What should I do?</summary>
-<p>
-We encourage you to reach out to your mentor first and let him/her know that you
-no longer need a mentor. Then, please let us know so that we can keep track of
-the mentoring status.
-</p>
+<summary>How can I make the most of this mentorship?</summary>
+<p>CALM is not an internship. Its goal is to support your research and development through
+brainstorming, industry insight and feedback. We encourage you to lead the communication: reach out
+to your mentor and propose a schedule that works for both of you. Come prepared to each meeting, for
+example with a few slides or a list of questions.</p>
+</details>
+
+## Communication and support
+
+<details>
+<summary>My mentor or mentee is not responding. What should I do?</summary>
+<p>Please remember that mentors are often very busy. If you get no response after several emails,
+contact us. We are here to help keep mentoring relationships going.</p>
 </details>
 
 <details>
-<summary>What if I found my mentor is not a good fit?</summary>
-<p>
-Please reach out to us if this happens. We will help with communication and try
-to match you with another mentor.
-</p>
+<summary>My mentor is not a good fit. What should I do?</summary>
+<p>Please contact us. We will help with communication and try to match you with another mentor.</p>
 </details>
 
 <details>
-<summary>I signed up for this program but have not been matched with a mentor yet. What should I expect next?</summary>
-<p>The CALM committee matches mentees with mentors according to their
-preferences. If you have not been matched, it does not mean we forgot about you!
-You will be placed on a waitlist. We are always checking the list to see if any
-new mentor signups could be a good match.
-</p>
+<summary>I can no longer support my mentees, or not all of them. What should I do?</summary>
+<p>We understand that your time is limited. Please let your mentee know first that your availability
+has changed, then let us know so that we can keep track of mentoring status.</p>
 </details>
 
-<br/>
+<details>
+<summary>I would like to end my mentorship early (for example, because I found a job). What should I do?</summary>
+<p>Please let your mentor know first that you no longer need a mentor, then let us know so that we can
+keep track of mentoring status.</p>
+</details>
 
-If you have other questions, feel free to reach out to us using [the contact
-page]({{ 'pages/contact-us.html' | relative_url }})!
+<details>
+<summary>How can I join the CALM committee?</summary>
+<p>We always welcome new committee members. See
+<a href="{{ '/pages/committee.html#join-the-committee' | relative_url }}">Join the committee</a> or
+email us at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</details>
+
+For anything else, email us at [{{ site.email }}](mailto:{{ site.email }}) or use the
+[feedback form]({{ '/pages/contact-us.html' | relative_url }}).

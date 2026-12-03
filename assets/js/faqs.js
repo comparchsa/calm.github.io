@@ -1,7 +1,6 @@
 function openAllDetails(obj) {
     var elems = document.getElementsByTagName("details");
-    console.log(elems);
-  obj.innerHTML = "Collapse All";
+  obj.innerHTML = "Collapse all";
   obj.setAttribute("onClick", "closeAllDetails(this);");
 
   for (var i = 0; i < elems.length; i++){
@@ -16,7 +15,7 @@ function closeAllDetails(obj) {
   for (var i = 0; i < elems.length; i++){
     elems[i].removeAttribute("open");
   }
-  obj.innerHTML = "Expand All";
+  obj.innerHTML = "Expand all";
 }
 
 

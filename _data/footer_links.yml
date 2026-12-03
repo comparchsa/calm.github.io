@@ -1,0 +1,25 @@
+# Community links shown in the footer of every page, in this order.
+# Set `active: false` to hide a link without deleting it.
+- name: CASA website
+  link: https://www.sigarch.org/casa/
+  active: true
+
+- name: Join CASA (Slack and mailing list)
+  link: https://forms.gle/NxxgVGAcVmFs5kRcA
+  active: true
+
+- name: CASA Google Group
+  link: https://groups.google.com/g/comparchsa
+  active: true
+
+- name: CASA on X
+  link: https://x.com/CompArchSA
+  active: true
+
+- name: CASA on LinkedIn
+  link: https://www.linkedin.com/company/computerarchitecturestudentassociation/posts/
+  active: true
+
+- name: ACM SIGARCH
+  link: https://www.sigarch.org/
+  active: true

@@ -1,0 +1,48 @@
+# =============================================================================
+# CALM committee, shown on the Committee page.
+#
+# current: shown with photo, role, affiliation and website.
+#   photo:       path under /assets/img/committee-membs/ (portrait, 3:4, about 300x400 px).
+#                Leave empty for a text-only entry. Remove location data from
+#                phone photos before adding them.
+#   role:        e.g. Chair, Co-chair, Committee member
+#   affiliation: institution or company
+#   website:     personal or institutional page (optional)
+#
+# past: listed by name only, alphabetically by last name on the page.
+#   years:       optional, e.g. "2021–2023"; shown after the name if given.
+#
+# To move someone to the past committee, delete their entry under `current`
+# and add their name under `past`.
+# =============================================================================
+
+current:
+  - name: Khyati Kiyawat
+    role: Chair
+    affiliation: University of Virginia
+    photo: /assets/img/committee-membs/kkiyawat.jpg
+    website: https://khyatikiyawat.github.io/
+
+past:
+  - name: Elba Garza
+    sort: Garza
+  - name: Udit Gupta
+    sort: Gupta
+  - name: Yueying Li
+    sort: Li
+  - name: Sihang Liu
+    sort: Liu
+  - name: Haiyue Ma
+    sort: Ma
+  - name: Suyash Mahar
+    sort: Mahar
+  - name: Abdulrahman Mahmoud
+    sort: Mahmoud
+  - name: Emily Ruppel
+    sort: Ruppel
+  - name: Gururaj Saileshwar
+    sort: Saileshwar
+  - name: Zixuan Wang
+    sort: Wang
+  - name: Annus Zulfiqar
+    sort: Zulfiqar
