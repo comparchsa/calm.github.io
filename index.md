@@ -61,7 +61,8 @@ projects.
 <div class="two-col">
 <div>
 <h3>For mentors</h3>
-<p>Faculty members, industry researchers and engineers, postdocs, and senior PhD students.</p>
+<p>Faculty members, industry researchers and engineers, postdocs, and senior PhD students
+(who mentor undergraduates).</p>
 {% include registration-status.html role="mentor" %}
 </div>
 <div>

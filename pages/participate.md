@@ -8,7 +8,7 @@ layout: default
 <p class="lede">CALM is a single mentorship program open to members of the computer architecture
 community in academia and industry. Each mentor and mentee pair decides what to discuss and how
 often to meet. You can sign up as a mentor, as a mentee, or as both: for example, a senior PhD
-student can mentor junior students while being mentored by a more senior researcher.</p>
+student can mentor undergraduates while being mentored by a more senior researcher.</p>
 
 {% assign prog = site.data.program -%}
 {% assign cyc = prog.cycles | where: "id", prog.current_cycle | first -%}
@@ -24,7 +24,7 @@ student can mentor junior students while being mentored by a more senior researc
 ### Who can be a mentor
 
 Faculty members, industry researchers and engineers, postdocs, and senior PhD students
-(for example, in their fourth year or later). When matching, the committee takes into account
+(for example, in their fourth year or later), who mentor undergraduate students. When matching, the committee takes into account
 each mentor's position, expertise and the topics they would like to discuss.
 
 ### Who you might mentor

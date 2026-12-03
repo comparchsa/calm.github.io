@@ -22,8 +22,7 @@ community. See <a href="#for-mentors">For mentors</a> and <a href="#for-mentees"
 <details>
 <summary>How long is "long-term"?</summary>
 <p>Mentorships last one year: each CALM cycle runs from March to the following February. Mentors and mentees decide together how often to meet; on the sign-up
-form, mentors choose a frequency such as once a month, once every two months or once a quarter.
-(The pilot program lasted six months.)</p>
+form, mentors choose a frequency such as once a month, once every two months or once a quarter.</p>
 </details>
 
 <details>
@@ -45,7 +44,7 @@ community.</p>
 
 <details>
 <summary>Can I sign up as both a mentee and a mentor?</summary>
-<p>Yes. For example, a senior PhD student can mentor junior students and, at the same time, be
+<p>Yes. For example, a senior PhD student can mentor undergraduate students and, at the same time, be
 mentored by a more senior member of our community.</p>
 </details>
 
@@ -75,7 +74,7 @@ has access to the information collected. If you have specific concerns, please
 <summary>Who can be a mentor?</summary>
 <p>We welcome mentors from different backgrounds, including (but not limited to) faculty members,
 industry researchers and engineers, postdocs, and senior PhD students (for example, fourth year and
-above). Our matching takes the mentor's position, expertise and preferred topics into account.</p>
+above), who mentor undergraduate students. Our matching takes the mentor's position, expertise and preferred topics into account.</p>
 </details>
 
 <details>

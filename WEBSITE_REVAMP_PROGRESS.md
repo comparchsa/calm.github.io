@@ -142,14 +142,13 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
   PDF (404), akshithasriraman.eecs.umich.edu (does not resolve; name kept as text). LinkedIn returns 999
   to scripts (bot block, not broken). Four redirected URLs updated to their targets.
 
-### Policies for committee review (kept from the FAQ, not verified against current practice)
-- "Only the CALM committee has access to any information collected" (privacy).
-- "In the future, we also hope to support junior faculty."
-- Mentees "should not expect" detailed research advice or draft reviews.
-- CASA's 2026 SIGARCH post describes mentors as "non-students" and CALM as running January–December with
-  sign-ups in late November/December; the site follows Khyati's decisions (senior PhD mentors; March to February).
-- Sources disagree on when the pilot ran (2021 kickoff; 2022 six-month pilot; 2023 call says 2022–2023),
-  so the FAQ says only "the pilot program lasted six months".
+### FAQ policies (reviewed by Khyati, 2026-12-03)
+- Kept as written: privacy ("Only the CALM committee has access…"), "we also hope to support junior
+  faculty", and what mentees should not expect from mentors.
+- Senior PhD students mentor undergraduates (now stated on Home, Participation and FAQs). Cycles run
+  March to February. CASA's 2026 SIGARCH post says otherwise on both; the site follows Khyati.
+- The pilot program is no longer mentioned in current-program text (FAQ). It stays in the archived
+  kickoff page and past announcements, which are historical.
 
 ## Phase 5: validation, cleanup and maintainer docs (done 2026-12-03, awaiting final approval)
 - `MAINTAINING.md` (new) covers the 13 maintenance tasks; `README.md` now starts with a CALM header
@@ -187,3 +186,4 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
 - Follow-up: AoE deadline, March–February cycle wording, past-research sentence removed.
 - Follow-up 2: removed the 2022 redirect helper; added CASA on LinkedIn.
 - Follow-up 3: contact address is info@comparchsa.org everywhere, from `site.email`.
+- Follow-up 4: senior PhD mentors mentor undergraduates; pilot removed from the FAQ.
