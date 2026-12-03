@@ -14,6 +14,7 @@ you should not need to edit HTML or CSS.
 | Menu | `_data/navigation.yml` |
 | Footer links | `_data/footer_links.yml` |
 | Page text | `index.md` and `pages/*.md` |
+| Contact email address | `email:` in `_config.yml` |
 | Colours, fonts, spacing | the `:root` block at the top of `assets/css/style.scss` |
 
 YAML tips: indentation is two spaces and matters; put text containing `:` or `–` in

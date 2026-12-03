@@ -51,7 +51,7 @@ Screenshots and review material are kept outside the repo in
    with no photos (changed 2026-12-03).
 3. Mentors include senior PhD students. Mentees include industry engineers.
 4. Existing FAQ policies stay as written (two-track wording is still removed).
-5. Contact: `mailto:comparchsa@gmail.com`.
+5. Contact: `info@comparchsa.org` (Khyati confirmed it reaches CASA, 2026-12-03; was comparchsa@gmail.com). Set once as `email:` in `_config.yml`.
 6. Font: **Noto Sans** (option A, approved 2026-12-03). Comparison page: https://claude.ai/artifact/BzPWHANf1k2jKhTTGLcBDx
 7. Name: "Computer Architecture Long-term Mentorship Program (CALM)".
 8. `/pages/events.html` folds into Announcements and Resources and redirects. The kickoff page stays at
@@ -71,8 +71,6 @@ Screenshots and review material are kept outside the repo in
     commit a06c3fd in 2022, returns 404); replaced with the motivation stated in the 2023 SIGARCH call.
 
 ## Open questions
-- Whether info@comparchsa.org (in `SECURITY.md`) still reaches CASA. Its domain has a mail forwarder
-  (NearlyFreeSpeech), but it could not be tested from this machine; Khyati is checking.
 - Exact day for the 2026–2027 conclusion and 2027–2028 start (month is known).
 - Past committee years (optional; names only for now).
 
@@ -188,3 +186,4 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
 - Phase 5: validation, cleanup and maintainer docs.
 - Follow-up: AoE deadline, March–February cycle wording, past-research sentence removed.
 - Follow-up 2: removed the 2022 redirect helper; added CASA on LinkedIn.
+- Follow-up 3: contact address is info@comparchsa.org everywhere, from `site.email`.

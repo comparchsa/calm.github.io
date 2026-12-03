@@ -28,4 +28,4 @@ architecture community.</p>
 </ul>
 {% endfor %}
 
-Is something missing? Email us at [comparchsa@gmail.com](mailto:comparchsa@gmail.com).
+Is something missing? Email us at [{{ site.email }}](mailto:{{ site.email }}).

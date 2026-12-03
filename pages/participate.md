@@ -96,4 +96,4 @@ If a match turns out not to be a good fit, contact us and we will try to find an
 ## Questions
 
 More answers are in the [FAQs]({{ '/pages/faqs.html' | relative_url }}). For anything else,
-email us at [comparchsa@gmail.com](mailto:comparchsa@gmail.com).
+email us at [{{ site.email }}](mailto:{{ site.email }}).

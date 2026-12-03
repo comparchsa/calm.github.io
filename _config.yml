@@ -4,6 +4,8 @@ title: Computer Architecture Long-term Mentorship Program (CALM)
 logo: /assets/img/logo.jpg
 
 description: "A year-long mentorship program of the Computer Architecture Student Association (CASA) for the computer architecture community in academia and industry."
+# Contact address used in the footer and on every page that says "email us".
+email: info@comparchsa.org
 show_downloads: false
 theme: jekyll-theme-minimal
 # GitHub repository; lets local builds with the github-pages gem work offline.

@@ -45,4 +45,4 @@ We thank everyone who has served on the CALM committee.
 We are always looking for CALM committee members to help with the day-to-day work of running
 a long-term mentoring program. If you can commit 1–2 hours a week to a role that involves
 communicating with members of the computer architecture community, please email us at
-[comparchsa@gmail.com](mailto:comparchsa@gmail.com).
+[{{ site.email }}](mailto:{{ site.email }}).

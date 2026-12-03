@@ -7,7 +7,7 @@ layout: default
 
 # Frequently asked questions
 
-<p class="lede">Can't find your question? Email us at <a href="mailto:comparchsa@gmail.com">comparchsa@gmail.com</a>.</p>
+<p class="lede">Can't find your question? Email us at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
 
 <button type="button" class="faq-toggle" onclick="openAllDetails(this);">Expand all</button>
 
@@ -66,7 +66,7 @@ and we keep checking it against new mentor sign-ups.</p>
 <summary>How is my sign-up information managed?</summary>
 <p>CALM takes care to protect the personal information of mentors and mentees. Only the CALM committee
 has access to the information collected. If you have specific concerns, please
-<a href="mailto:comparchsa@gmail.com">contact the committee</a>.</p>
+<a href="mailto:{{ site.email }}">contact the committee</a>.</p>
 </details>
 
 <h2 id="for-mentors">For mentors</h2>
@@ -170,8 +170,8 @@ keep track of mentoring status.</p>
 <summary>How can I join the CALM committee?</summary>
 <p>We always welcome new committee members. See
 <a href="{{ '/pages/committee.html#join-the-committee' | relative_url }}">Join the committee</a> or
-email us at <a href="mailto:comparchsa@gmail.com">comparchsa@gmail.com</a>.</p>
+email us at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
 </details>
 
-For anything else, email us at [comparchsa@gmail.com](mailto:comparchsa@gmail.com) or use the
+For anything else, email us at [{{ site.email }}](mailto:{{ site.email }}) or use the
 [feedback form]({{ '/pages/contact-us.html' | relative_url }}).
