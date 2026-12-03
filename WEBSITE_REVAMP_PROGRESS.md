@@ -147,9 +147,33 @@ Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phas
 - Sources disagree on when the pilot ran (2021 kickoff; 2022 six-month pilot; 2023 call says 2022–2023),
   so the FAQ says only "the pilot program lasted six months".
 
+## Phase 5: validation, cleanup and maintainer docs (done 2026-12-03, awaiting final approval)
+- `MAINTAINING.md` (new) covers the 13 maintenance tasks; `README.md` now starts with a CALM header
+  pointing to it (template notes kept below).
+- `_config.yml`: `exclude:` list so repo-only files are not published (before this, this progress file,
+  README, docs/, script/ and the gemspec were copied to the live site); `repository:` for local builds;
+  a real `description:` (it was empty, so GitHub filled in the repo description "CALM's webpage", which
+  appeared in every page title and link preview).
+- `Gemfile` replaced with the standard `github-pages` + `webrick` one (the old one pointed at the template
+  gemspec and failed under Bundler). GitHub Pages ignores it; it only affects local previews.
+- Removed: `time-fmt-local.js` script tag (no page uses it; file kept), unused `.event-header` and
+  `.event-thumbnail-img` CSS.
+- Tests (2026-12-03), on a build made with the github-pages gem (Jekyll 3.10.0):
+  build OK; `bundle exec jekyll serve` serves pages; 8 pages × 5 widths with no horizontal overflow;
+  no broken internal links or anchors; 30/31 external links return 200 (LinkedIn answers 999 to scripts);
+  axe-core 4.10 WCAG 2.1 A/AA + best practice: 0 violations on 8 pages at 1440 and 375; one h1 per page;
+  aria-current correct; skip link works; visible focus on every tabbed element; FAQ opens by keyboard and
+  Expand/Collapse all works; /pages/events.html redirects; deadline and form links match on Home,
+  Participation and Announcements; no track wording, stale forms or placeholder text.
+  Timeline scenarios rebuilt from the current code: 21/21 checks pass.
+- Left for Khyati: 10 old committee photos in `assets/img/committee-membs/` are no longer shown but are
+  still public at their URLs (delete or keep); `pages/redir.md` + `redir.js` point at an event page that
+  no longer exists (harmless; delete or keep).
+
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
 - Phase 1: shared foundation, commit `0ef8d97`.
 - Phase 2: homepage and timeline, commit `8ce6095` (review link added in a follow-up commit).
 - Phase 3: Participation and Committee pages, commit `e920ffa` (review link added in a follow-up commit).
 - Phase 4: Announcements, Resources and FAQs, plus Phase 3 feedback (photo crop, mentorship length).
+- Phase 5: validation, cleanup and maintainer docs.

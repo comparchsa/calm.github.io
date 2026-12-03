@@ -3,11 +3,32 @@ title: Computer Architecture Long-term Mentorship Program (CALM)
 # Used by jekyll-seo-tag for search engines and link previews.
 logo: /assets/img/logo.jpg
 
-description:
+description: "A year-long mentorship program of the Computer Architecture Student Association (CASA) for the computer architecture community in academia and industry."
 show_downloads: false
 theme: jekyll-theme-minimal
+# GitHub repository; lets local builds with the github-pages gem work offline.
+repository: comparchsa/calm.github.io
 
 include:
   - pages
 
 # Colours and fonts live in assets/css/style.scss (the :root block at the top).
+
+# Repository files that are not part of the website (not published).
+exclude:
+  - README.md
+  - MAINTAINING.md
+  - WEBSITE_REVAMP_PROGRESS.md
+  - SECURITY.md
+  - LICENSE
+  - docs
+  - script
+  - Gemfile
+  - Gemfile.lock
+  - jekyll-theme-minimal.gemspec
+  - thumbnail.png
+  - .rubocop.yml
+  - .travis.yml
+  - .sass-cache
+  - vendor
+  - node_modules
