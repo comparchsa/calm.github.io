@@ -3,6 +3,8 @@ title: Computer Architecture Long-term Mentorship Program (CALM)
 # Used by jekyll-seo-tag for search engines and link previews.
 logo: /assets/img/logo.jpg
 
+# Short phrase shown after the site name in the homepage title (browser tab, search results).
+tagline: "A CASA mentorship program"
 description: "A year-long mentorship program of the Computer Architecture Student Association (CASA) for the computer architecture community in academia and industry."
 # Contact address used in the footer and on every page that says "email us".
 email: info@comparchsa.org
