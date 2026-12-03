@@ -1,0 +1,19 @@
+{%- comment -%}
+  Latest announcement: the first entry in _data/announcements.yml with current: true.
+{%- endcomment -%}
+{%- assign ann = site.data.announcements | where: "current", true | first -%}
+{%- if ann -%}
+<section class="announcement" aria-labelledby="latest-news">
+  <p class="announcement-meta">Latest news · <time datetime="{{ ann.date | date: '%Y-%m-%d' }}">{{ ann.date | date: "%B %-d, %Y" }}</time></p>
+  <h2 id="latest-news">{{ ann.title }}</h2>
+  {{ ann.body | markdownify }}
+  {%- if ann.registration_cycle -%}
+  {%- assign rc = site.data.program.cycles | where: "id", ann.registration_cycle | first -%}
+  {%- if rc.registration.status == "open" -%}
+  {%- if rc.registration.closes -%}{%- assign closes = rc.registration.closes | date: "%B %-d, %Y" -%}{%- else -%}{%- assign closes = false -%}{%- endif %}
+  <p class="announcement-links">{% if closes %}Open until {{ closes }}: {% endif %}<a href="{{ rc.registration.mentor_form }}">Mentor sign-up form</a> · <a href="{{ rc.registration.mentee_form }}">Mentee sign-up form</a></p>
+  {%- endif -%}
+  {%- endif %}
+  <p class="announcement-more"><a href="{{ '/pages/announcements.html' | relative_url }}">All announcements</a></p>
+</section>
+{%- endif -%}

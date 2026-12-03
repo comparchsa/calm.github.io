@@ -257,15 +257,175 @@ button:hover { background: var(--surface-grey); }
 
 /* ---------------------------------------------------------- components -- */
 
-/* Announcement box (_includes/start-banner.html) */
+/* Opening paragraph under a page heading */
+.lede { margin-bottom: 1.25rem; }
+
+/* Latest announcement (_includes/announcement.html and the older
+   start-banner.html / end-banner.html includes). Red marks what is current. */
 .announcement {
   background: var(--surface-grey);
-  border-left: 4px solid var(--casa-blue);
-  padding: 0.75rem 1rem;
-  margin: 0 0 1.5rem;
+  border-left: 4px solid var(--casa-red);
+  padding: 0.8rem 1.1rem 0.85rem;
+  margin: 0 0 1.75rem;
   max-width: 820px;
 }
-.announcement p { margin: 0; }
+.announcement p { margin: 0 0 0.4em; }
+.announcement p:last-child { margin-bottom: 0; }
+.announcement h2 {
+  font-size: var(--size-h3);
+  color: var(--casa-red);
+  margin: 0 0 0.3em;
+  padding: 0;
+  border: 0;
+}
+.announcement-meta { font-size: var(--size-small); color: var(--muted); }
+.announcement-links { font-weight: 700; }
+.announcement-more { font-size: var(--size-small); }
+
+/* Registration status lines (_includes/registration-status.html) */
+.reg { margin: 0 0 1em; }
+
+/* Two side-by-side columns that stack on phones */
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.two-col h3 { margin-top: 0.25em; }
+
+/* ------------------------------------------------- Program timeline -- */
+/* Built by _includes/timeline.html from _data/program.yml.
+   Completed: grey fill. Ongoing/open: solid CASA blue. Upcoming: dashed
+   outline. Every bar also carries its status in words. */
+.tl {
+  position: relative;
+  padding-top: 1.6rem;
+  margin: 0.75rem 0 0.75rem;
+  border-top: 1px solid var(--rule);
+}
+.tl-lane {
+  padding: 0.5rem 0 0.6rem;
+  border-bottom: 1px solid var(--rule);
+}
+.tl-label {
+  margin: 0 0 0.35rem;
+  font-size: var(--size-nav);
+  line-height: 1.3;
+}
+.tl-track {
+  display: grid;
+  grid-template-columns: repeat(var(--tl-cols), minmax(0, 1fr));
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.tl-item {
+  margin: 0;
+  min-height: 3.6rem;
+  padding: 0.35rem 0.45rem;
+  border: 1px solid;
+  font-size: 0.8125rem;   /* 13px */
+  line-height: 1.3;
+  overflow-wrap: normal;  /* never split a word inside a bar */
+  hyphens: manual;
+}
+.tl-title { display: block; font-weight: 700; }
+.tl-title a { color: inherit; }
+.tl-full { display: none; }
+.tl-status, .tl-date { display: block; }
+.tl-done { background: var(--surface-grey-2); border-color: #cfcfcf; color: var(--text); }
+.tl-now  { background: var(--casa-blue); border-color: var(--casa-blue); color: #fff; }
+.tl-next { background: var(--background); border-style: dashed; border-color: var(--casa-blue); color: var(--heading); }
+.tl-here {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(100% * var(--tl-here));
+  width: 0;
+  border-left: 2px solid var(--casa-red);
+  box-shadow: -1px 0 0 #fff, 1px 0 0 #fff;
+  z-index: 1;
+  pointer-events: none;
+}
+.tl-here span {
+  position: absolute;
+  top: 0.15rem;
+  left: 6px;
+  white-space: nowrap;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--casa-red);
+}
+.tl-here-flip span { left: auto; right: 6px; }
+.tl-undated { margin: 0.4rem 0 0; font-size: var(--size-small); color: var(--muted); }
+.tl-legend-item { white-space: nowrap; margin-right: 0.9em; }
+p.tl-here-text {
+  /* Text summary of the current position; shown on phones, kept for screen readers */
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.tl-legend {
+  font-size: var(--size-small);
+  color: var(--muted);
+  margin: 0 0 0.6rem;
+}
+.tl-key {
+  display: inline-block;
+  width: 1.6em;
+  height: 0.9em;
+  margin: 0 0.35em 0 0;
+  vertical-align: -0.05em;
+  border: 1px solid;
+}
+.tl-legend-note { display: block; margin-top: 0.2em; }
+.tl-next-milestone { margin: 0 0 1em; }
+
+/* Dates mode (wide screens): one row per milestone, Gantt style.
+   Left: title, status and date. Right: the bar on a month grid. */
+@media (min-width: 981px) {
+  .tl[data-mode="dates"] { --tl-row-label: 260px; }
+  .tl[data-mode="dates"] .tl-track { display: block; }
+  .tl[data-mode="dates"] .tl-here {
+    left: calc(var(--tl-row-label) + (100% - var(--tl-row-label)) * var(--tl-here));
+  }
+  .tl-row {
+    display: grid;
+    grid-template-columns: var(--tl-row-label) repeat(var(--tl-cols), minmax(0, 1fr));
+    align-items: center;
+    min-height: 0;
+    padding: 0.2rem 0;
+    border: 0;
+    background: none;
+    color: var(--text);
+  }
+  .tl-row.tl-done, .tl-row.tl-now, .tl-row.tl-next { background: none; color: var(--text); border: 0; }
+  .tl-rowtext { grid-column: 1; grid-row: 1; padding-right: 0.75rem; }
+  .tl-row .tl-title { color: var(--heading); }
+  .tl-row .tl-title a { color: var(--casa-blue); }
+  .tl-row .tl-status, .tl-row .tl-date { display: inline; color: var(--muted); }
+  .tl-row .tl-date::before { content: " · "; }
+  .tl-bar { grid-row: 1; height: 1.1rem; border: 1px solid; }
+  .tl-row.tl-done .tl-bar { background: var(--surface-grey-2); border-color: #b5b5b5; }
+  .tl-row.tl-now .tl-bar { background: var(--casa-blue); border-color: var(--casa-blue); }
+  .tl-row.tl-next .tl-bar { background: var(--background); border-style: dashed; border-color: var(--casa-blue); }
+  .tl[data-mode="dates"] .tl-undated { padding-left: 0; }
+  .tl-axis {
+    display: grid;
+    grid-template-columns: var(--tl-row-label) repeat(var(--tl-cols), minmax(0, 1fr));
+    font-size: var(--size-small);
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+  }
+  .tl-axis span { grid-row: 1; padding-left: 4px; border-left: 1px solid var(--border); white-space: nowrap; }
+}
+.tl-axis { display: none; }
+@media (min-width: 981px) { .tl[data-mode="dates"] .tl-axis { display: grid; } }
 
 /* FAQ entries */
 details {
@@ -358,6 +518,38 @@ details > div {
     font-size: var(--size-small);
   }
   .content { padding-top: 1.25rem; }
+  .two-col { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Timeline as a stacked list on narrow screens */
+@media (max-width: 980px) {
+  .tl { padding-top: 0; }
+  .tl-here { display: none; }
+  .tl-track { display: block; }
+  .tl-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 0.75rem;
+    min-height: 0;
+    margin-bottom: 4px;
+    font-size: var(--size-small);
+  }
+  .tl-bar { display: none; }
+  .tl-rowtext { display: contents; }
+  .tl-short { display: none; }
+  .tl-full { display: inline; }
+  .tl-status { grid-column: 2; grid-row: 1; text-align: right; }
+  .tl-date { grid-column: 1; }
+  p.tl-here-text {
+    position: static;
+    width: auto; height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+    margin: 0.5rem 0 0.75rem;
+    padding-left: 0.6rem;
+    border-left: 3px solid var(--casa-red);
+  }
 }
 
 @media (max-width: 359px) {

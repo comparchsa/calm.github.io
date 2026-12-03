@@ -75,6 +75,25 @@ Screenshots and review material are kept outside the repo in
   Home, Participation and Resources have no h1, and the kickoff page has 3. These are content fixes for Phases 2–4.
 - Review page: https://claude.ai/artifact/2PMPkkmHqjq6if8FyJfXWL. Screenshots are in `calm_revamp_review/screenshots/phase1/`.
 
+## Phase 2: homepage and program timeline (done 2026-12-03, awaiting approval)
+- `_data/program.yml` holds the cycles, registration (status, forms, closing date), timeline milestones,
+  the "We are here" position and the next milestone. `_data/announcements.yml` holds the announcements;
+  the homepage shows the first one with `current: true`.
+- New includes: `timeline.html`, `announcement.html` and `registration-status.html`. Home and Participation share
+  the registration line. Form links appear only while `registration.status: open`.
+- Timeline, provisional mode (live): two lanes on a 10-slot grid, status shown in words on every bar, and a red
+  "We are here" line. Below 980 px it becomes a stacked list with a "We are here" sentence.
+- Timeline, dates mode (tested, not live): Gantt rows on a month grid with year labels. Statuses come from dates
+  unless `override` is set. Undated milestones are listed as "Not yet scheduled". `assets/js/timeline.js`
+  (loaded only in this mode) moves "We are here" to the visitor's date.
+- The announcement uses the CASA red for its edge and title (Khyati, 2026-12-03).
+- The homepage was rewritten as one program with no tracks. The kickoff panels are linked under Resources.
+- On the Participation page only the 2023 form links were replaced by the shared registration status.
+  The full rewrite is Phase 3.
+- Tests: build OK; no horizontal overflow at 1440/1024/768/375/320. Three scenarios were built from throwaway
+  copies with test data (closing registration, archiving or adding a cycle, dates mode with a browser clock
+  set to 2027-03-15); all checks pass. No test dates are in the repo.
+
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
-- Phase 1: shared foundation, uncommitted on `website-revamp`.
+- Phase 1: shared foundation, commit `0ef8d97`.

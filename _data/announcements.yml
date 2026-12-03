@@ -1,0 +1,28 @@
+# =============================================================================
+# Announcements, newest first. The homepage shows the first entry with
+# `current: true`; the Announcements page lists them all.
+#
+# To publish an announcement, add a new entry at the TOP of this list and set
+# `current: false` on the one it replaces.
+#
+# Fields
+#   date:   YYYY-MM-DD the announcement was posted
+#   cycle:  the program cycle it concerns, e.g. "2027-28" (optional)
+#   title:  one line
+#   body:   one or two short paragraphs (Markdown allowed)
+#   current: true for the announcement shown on the homepage
+#   registration_cycle: (optional) a cycle id from _data/program.yml. When that
+#           cycle's registration is open, the mentor and mentee sign-up links and
+#           the closing date are added under the announcement automatically.
+#           When registration closes, they disappear by themselves.
+# =============================================================================
+
+- date: 2026-12-03
+  cycle: "2027-28"
+  title: "CALM 2027–2028: Sign-ups are open"
+  body: >-
+    Mentor and mentee sign-up forms for the CALM 2027–2028 mentorship cycle are
+    now live. Matching is expected around February 2027. We look forward to
+    welcoming both new and returning participants.
+  current: true
+  registration_cycle: "2027-28"
