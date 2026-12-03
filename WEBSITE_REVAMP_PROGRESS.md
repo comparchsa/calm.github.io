@@ -93,7 +93,9 @@ Screenshots and review material are kept outside the repo in
 - Tests: build OK; no horizontal overflow at 1440/1024/768/375/320. Three scenarios were built from throwaway
   copies with test data (closing registration, archiving or adding a cycle, dates mode with a browser clock
   set to 2027-03-15); all checks pass. No test dates are in the repo.
+- Review page: https://claude.ai/artifact/WRG83utfJVGfML2Dv9GpFH. Screenshots are in `calm_revamp_review/screenshots/phase2/`.
 
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
 - Phase 1: shared foundation, commit `0ef8d97`.
+- Phase 2: homepage and timeline, commit `8ce6095` (review link added in a follow-up commit).
