@@ -114,7 +114,7 @@ cycles:
         span: 1
       - id: begins
         title: "Program begins"
-        short_title: "Program begins"
+        short_title: "Begins"
         date_label: "Around Mar 2027"
         status: upcoming
         slot: 8

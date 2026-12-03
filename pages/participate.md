@@ -17,7 +17,7 @@ student can mentor undergraduates while being mentored by a more senior research
 {% include registration-status.html role="both" %}
 {% include cycle-dates.html %}
 
-<p class="page-jump">On this page: <a href="#for-mentors">For mentors</a> · <a href="#for-mentees">For mentees</a> · <a href="#questions">Questions</a></p>
+<p class="page-jump">On this page: <a href="#for-mentors">For mentors</a>, <a href="#for-mentees">For mentees</a>, <a href="#questions">Questions</a></p>
 
 ## For mentors
 
