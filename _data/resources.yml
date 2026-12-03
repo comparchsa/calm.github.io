@@ -1,0 +1,103 @@
+# =============================================================================
+# Resources page. Sections appear in this order; items appear in the order listed.
+#
+# To add a resource, add an item under the right section:
+#   - name: "Name of the resource"
+#     url: "https://..."          # leave out if there is no working link
+#     description: "One plain sentence on what it is."
+#     note: "Optional extra line, e.g. that an article is historical."
+#
+# Internal pages use a path such as /pages/faqs.html.
+# Check that a link works before adding it, and do not add a resource only to
+# fill a section.
+# =============================================================================
+
+sections:
+  - id: about-calm
+    title: "About CALM"
+    items:
+      - name: "A Call for Participation in the 2023–2024 Computer Architecture Long-term Mentorship Program"
+        url: "https://www.sigarch.org/a-call-for-participation-in-the-2023-2024-computer-architecture-long-term-mentorship-program/"
+        description: >-
+          SIGARCH blog, November 8, 2023. Explains why CALM was started, how it differs from
+          conference-based mentoring, and what mentors and mentees can expect.
+        note: "Historical article: its dates and sign-up forms were for the 2023–2024 cycle and are closed."
+      - name: "A Happy 6th Birthday to the Computer Architecture Student Association"
+        url: "https://www.sigarch.org/a-happy-6th-birthday-to-the-computer-architecture-student-association/"
+        description: >-
+          SIGARCH blog, October 28, 2026. CASA's overview of its programs, with a section on CALM:
+          in 2026 the program had 51 mentors and 82 mentees.
+
+  - id: mentoring
+    title: "Mentoring resources"
+    items:
+      - name: "CALM Tips for Mentors / Mentees"
+        url: "https://docs.google.com/document/d/17BXKgh9KPF7lFw0XH-kV-DXsiJlFpyMPsTHWLgKGtRo/edit?usp=sharing"
+        description: "Practical suggestions from the CALM committee for getting the most out of a mentoring relationship."
+      - name: "Participation"
+        url: /pages/participate.html
+        description: "What CALM asks of mentors and mentees, how matching works and the time commitment."
+      - name: "FAQs"
+        url: /pages/faqs.html
+        description: "Answers about matching, expectations, and what to do if a mentoring relationship is not working."
+
+  - id: talks
+    title: "Talks and recordings"
+    items:
+      - name: "CALM kickoff panels (October 2021)"
+        url: /pages/events/calm-kickoff.html
+        description: >-
+          Two recorded panel sessions, held during MICRO 2021, on mentoring and what makes a mentoring
+          relationship work, with panelists from industry and academia.
+
+  - id: phd
+    title: "PhD and career resources"
+    items:
+      - name: "MyCSPhD"
+        url: "https://mycsphd.org/"
+        description: "Whether, why and how to get a PhD in computer science."
+      - name: "PhD Life Raft"
+        url: "https://thephdliferaft.com/"
+        description: "Blog and podcast in which Dr Emma Brodzinski discusses common PhD student issues."
+      - name: "PhD Success Community"
+        url: "https://phdsuccess.eu/phd-success-community"
+        description: "A network for PhD students across Europe."
+      - name: "PhD Forum on X"
+        url: "https://x.com/PhDForum"
+        description: "Community account for PhD students."
+
+  - id: workshops
+    title: "Workshops for students"
+    items:
+      - name: "yArch"
+        url: "https://sites.gatech.edu/yarch2021/"
+        description: "Workshop for junior researchers interested in computer architecture (2021 site)."
+      - name: "uArch"
+        description: "Undergraduate Architecture Mentoring workshop, held with ISCA."
+        note: "The 2021 workshop site is no longer available."
+
+  - id: support
+    title: "Getting support"
+    items:
+      - name: "SIGARCH CARES"
+        url: "https://www.sigarch.org/benefit/cares/"
+        description: "Support for people who experience or witness discrimination, harassment or other ethics policy violations."
+
+  - id: community
+    title: "Community"
+    items:
+      - name: "Computer Architecture Student Association (CASA)"
+        url: "https://www.sigarch.org/casa/"
+        description: "The student-led organization that runs CALM, along with student socials, MaSS/MaSA and other programs, including a summer DEI reading group."
+      - name: "Join CASA's Slack and mailing list"
+        url: "https://forms.gle/NxxgVGAcVmFs5kRcA"
+        description: "Sign-up form for CASA's Slack workspace, where CALM announcements are shared."
+      - name: "ACM SIGARCH"
+        url: "https://www.sigarch.org/"
+        description: "ACM's special interest group on computer architecture."
+      - name: "WICArch"
+        url: "https://www.sigarch.org/wicarch/"
+        description: "Community for women studying and working in computer architecture."
+      - name: "PLTea"
+        url: "https://pltea.github.io/"
+        description: "Informal virtual discussions for the programming languages community."

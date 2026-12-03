@@ -18,7 +18,7 @@ during each cycle.</p>
 {%- for m in site.data.committee.current %}
   <li class="directory-entry">
     {%- if m.photo %}
-    <img class="directory-photo" src="{{ m.photo | relative_url }}" alt="Photo of {{ m.name }}" width="120" height="150">
+    <img class="directory-photo" src="{{ m.photo | relative_url }}" alt="Photo of {{ m.name }}" width="120" height="160">
     {%- endif %}
     <div class="directory-text">
       <p class="directory-name">{% if m.website %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</p>

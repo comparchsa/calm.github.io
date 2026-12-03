@@ -121,6 +121,7 @@ cycles:
       - id: mentorship
         title: "Mentorship period"
         short_title: "Mentorship period"
+        date_label: "Lasts one year"
         status: upcoming
         slot: 9
         span: 2

@@ -1,16 +1,14 @@
 ---
-title: "Contact us"
+title: "Contact"
 layout: default
-categories: "navigation"
-order: 10
 ---
 
-We'd love to hear your opinion, ideas or comments. Get in touch with us at
-[comparchsa@gmail.com](mailto:comparchsa@gmail.com)
+# Contact
 
-<iframe class="embedded-form" style="width: 100%;"
+We'd love to hear your opinions, ideas or comments. Email the CALM committee at
+[comparchsa@gmail.com](mailto:comparchsa@gmail.com), or use the feedback form below.
+
+<iframe class="embedded-form" title="CALM feedback form"
 onload='this.style.background = "none";'
 src="https://docs.google.com/forms/d/e/1FAIpQLScYLU6gcRqpxKo69l6c8BBQguiWh9_OSZPnr2xxTzVwXwuFSA/viewform?embedded=true"
-height="1290" frameborder="0" marginheight="0" allowtransparency="false"
-marginwidth="0">Loading…</iframe>
-
+height="1290">Loading…</iframe>

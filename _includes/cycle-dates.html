@@ -1,12 +1,12 @@
 {%- comment -%}
   Key dates for the current cycle, from the milestones in _data/program.yml.
-  Shows each visible milestone with its date label ("Date to be announced" if it has no date_label yet).
+  Shows each visible milestone with its date_label; a milestone without one is listed by title only.
 {%- endcomment -%}
 {%- assign prog = site.data.program -%}
 {%- assign cyc = prog.cycles | where: "id", prog.current_cycle | first -%}
 <ul class="key-dates">
 {%- for m in cyc.milestones %}
 {%- if m.visible == false -%}{%- continue -%}{%- endif %}
-  <li><span class="key-dates-what">{{ m.title }}</span> <span class="key-dates-when">{% if m.date_label %}{{ m.date_label }}{% else %}Date to be announced{% endif %}</span></li>
+  <li><span class="key-dates-what">{{ m.title }}</span> {% if m.date_label %}<span class="key-dates-when">{{ m.date_label }}</span>{% endif %}</li>
 {%- endfor %}
 </ul>

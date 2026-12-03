@@ -58,14 +58,15 @@ Screenshots and review material are kept outside the repo in
    `/pages/events/calm-kickoff.html`, because the 2023 SIGARCH post links to it.
 9. 2027–2028 sign-up forms (live, verified 2026-12-03): mentor https://forms.gle/nzhvodLj1AWBwMiq7,
    mentee https://forms.gle/bSGggGFEvXvQoPi5A. Registration status: **open** until 2027-01-15.
-10. 2026–2027 ends in **February 2027**; 2027–2028 begins around **March 2027**.
-11. Committee photo: `Khyati.jpg` from the three provided, cropped to 300×375. Location (GPS) and other
+10. 2026–2027 ends in **February 2027**; 2027–2028 begins around **March 2027**. Mentorship period: no dates,
+    only "Lasts one year" (Khyati, 2026-12-03). Matching stays around February 2027.
+11. Committee photo: `Khyati.jpg` from the three provided, zoomed out on request to the full image width
+    (3:4, 300×400, shown at 120×160). Location (GPS) and other
     metadata were removed. The old photos in `assets/img/committee-membs/` are unused but kept until Phase 5.
 
 ## Open questions
 - Closing time zone for January 15, 2027 (for example AoE), if the forms state one.
-- Exact day for the 2026–2027 conclusion and 2027–2028 start (month is known). Mentorship period end date for 2027–2028.
-- Whether the Google Forms still say December 23 (only Khyati can edit them), and whether matching is still around February.
+- Exact day for the 2026–2027 conclusion and 2027–2028 start (month is known).
 - Past committee years (optional; names only for now).
 
 ## Phase 1: shared visual foundation (done 2026-12-03, awaiting approval)
@@ -116,8 +117,39 @@ Screenshots and review material are kept outside the repo in
   one h1 each; heading order h1 > h2 > h3; aria-current correct; jump links resolve; photo loads.
 - Review page: https://claude.ai/artifact/JRWKTvnNKCq4QAQ2UPJJQ2. Screenshots are in `calm_revamp_review/screenshots/phase3/`.
 
+## Phase 4: Announcements, Resources and FAQs (done 2026-12-03)
+Khyati asked to go to Phase 5 after Phase 3; Phase 4 was done first because Phase 5 validates its pages.
+- Announcements page is generated from `_data/announcements.yml`: the current announcement (same block as
+  the homepage) and five past announcements with dates from the git history (2021-12-22, 2022-03-18,
+  2022-06-20, 2023-11-08, 2026-08-04). Past ones are in the past tense and carry no form links.
+  The 2026-05 "this webpage is very out of date" banner was not kept as an announcement.
+- Resources page is generated from the new `_data/resources.yml`, in seven sections. Includes both SIGARCH
+  posts (the 2023 call labelled historical), the CALM tips doc, the kickoff recordings, and the existing
+  PhD, workshop, support and community links. `target="_blank"` removed.
+- FAQs regrouped into About CALM, Participation and matching, For mentors, For mentees, Communication and
+  support. Track questions merged into "What can I expect from my mentor?". Fixed "Mentors may come from"
+  (meant mentees). "Co-chairs" became "the committee".
+- Kickoff page: one h1, archived note, past tense, heading order fixed, 2021 sign-up forms removed,
+  alt text "Photo of …", iframe titles, redirected URLs updated.
+- `/pages/events.html` redirects to `/pages/resources.html#talks` (new `_layouts/redirect.html`, no plugin).
+- Contact page: h1, iframe title. Its feedback form ("CALM Feedback Form") is open.
+- Links checked 2026-12-03 (curl): broken and removed — uArch 2021 site (404), FAQ "past research" Drive
+  PDF (404), akshithasriraman.eecs.umich.edu (does not resolve; name kept as text). LinkedIn returns 999
+  to scripts (bot block, not broken). Four redirected URLs updated to their targets.
+
+### Policies for committee review (kept from the FAQ, not verified against current practice)
+- "Only the CALM committee has access to any information collected" (privacy).
+- "Our past research showed that most attendees would prefer longer-term mentoring": source PDF is gone.
+- "In the future, we also hope to support junior faculty."
+- Mentees "should not expect" detailed research advice or draft reviews.
+- CASA's 2026 SIGARCH post describes mentors as "non-students" and CALM as running January–December with
+  sign-ups in late November/December; the site follows Khyati's decisions (senior PhD mentors; Feb/Mar).
+- Sources disagree on when the pilot ran (2021 kickoff; 2022 six-month pilot; 2023 call says 2022–2023),
+  so the FAQ says only "the pilot program lasted six months".
+
 ## Phase log
 - Phase 0: inspection only. Only this file and the branch were added.
 - Phase 1: shared foundation, commit `0ef8d97`.
 - Phase 2: homepage and timeline, commit `8ce6095` (review link added in a follow-up commit).
 - Phase 3: Participation and Committee pages, commit `e920ffa` (review link added in a follow-up commit).
+- Phase 4: Announcements, Resources and FAQs, plus Phase 3 feedback (photo crop, mentorship length).

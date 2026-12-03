@@ -2,7 +2,7 @@
 # CALM committee, shown on the Committee page.
 #
 # current: shown with photo, role, affiliation and website.
-#   photo:       path under /assets/img/committee-membs/ (portrait, about 300x375 px).
+#   photo:       path under /assets/img/committee-membs/ (portrait, 3:4, about 300x400 px).
 #                Leave empty for a text-only entry. Remove location data from
 #                phone photos before adding them.
 #   role:        e.g. Chair, Co-chair, Committee member

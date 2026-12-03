@@ -1,5 +1,6 @@
 {%- comment -%}
   Latest announcement: the first entry in _data/announcements.yml with current: true.
+  Pass more=false to leave out the "All announcements" link (used on that page itself).
 {%- endcomment -%}
 {%- assign ann = site.data.announcements | where: "current", true | first -%}
 {%- if ann -%}
@@ -14,6 +15,8 @@
   <p class="announcement-links">{% if closes %}Open until {{ closes }}: {% endif %}<a href="{{ rc.registration.mentor_form }}">Mentor sign-up form</a> · <a href="{{ rc.registration.mentee_form }}">Mentee sign-up form</a></p>
   {%- endif -%}
   {%- endif %}
+  {%- unless include.more == false %}
   <p class="announcement-more"><a href="{{ '/pages/announcements.html' | relative_url }}">All announcements</a></p>
+  {%- endunless %}
 </section>
 {%- endif -%}

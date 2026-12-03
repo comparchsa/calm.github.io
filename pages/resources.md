@@ -1,40 +1,31 @@
 ---
 title: "Resources"
 layout: default
-categories: "navigation"
-order: 4
 ---
 
-Checkout these other helpful resources:
+# Resources
 
-## PhD Resources
-- [MyCSPhD](https://mycsphd.org){:target="_blank"} \| Whether, why, and how to get a PhD in Computer Science.
-- [PhD Life Raft](https://thephdliferaft.com){:target="_blank"} \| Blog/podcast where Dr Emma Brodzinski discusses common PhD student issues.
-- [PhD Success Community](https://phdsuccess.eu/phd-success-community){:target="_blank"} \| Network/connect with PhD students from all over Europe.
-- [PhD Forum - Twitter](https://twitter.com/PhDForum){:target="_blank"} \| Twitter community for PhD students.
+<p class="lede">Articles about CALM, mentoring material, recordings and links to the wider computer
+architecture community.</p>
 
+<!-- This page is generated from _data/resources.yml. Edit that file, not this page. -->
 
-## Get support
-- [CARES SIGARCH](https://www.sigarch.org/benefits/cares){:target="_blank"} \| Support for people who
-  experience or witness discrimination, harassment, or other ethical policy
-  violations.
-  
-## Beginners resources
-- [YArch](https://sites.gatech.edu/yarch2021/){:target="_blank"} \| Workshop for junior researchers with interest in Computer Architecture.
-- [UArch](https://sites.google.com/uarch2021/){:target="_blank"} \| Undergraduate Architecture Mentoring (uArch) workshop.
+{% for sec in site.data.resources.sections %}
+<h2 id="{{ sec.id }}">{{ sec.title }}</h2>
+<ul class="resource-list">
+{%- for r in sec.items %}
+  <li>
+    {%- if r.url -%}
+    {%- assign first = r.url | slice: 0 -%}
+    <a class="resource-name" href="{% if first == '/' %}{{ r.url | relative_url }}{% else %}{{ r.url }}{% endif %}">{{ r.name }}</a>
+    {%- else -%}
+    <span class="resource-name">{{ r.name }}</span>
+    {%- endif %}
+    {%- if r.description %}<br>{{ r.description }}{% endif %}
+    {%- if r.note %}<br><span class="resource-note">{{ r.note }}</span>{% endif %}
+  </li>
+{%- endfor %}
+</ul>
+{% endfor %}
 
-  
-## Communities
-- [Computer Architecture Student
-  Association](http://comparchsa.org/index.html){:target="_blank"} \|
-  Independent student-run organization to develop
-  and foster a positive and inviting student community within computer
-  architecture.
-- [PLTea](https://pltea.github.io){:target="_blank"} \| PLTea is an initiative to bring together the members
-  of programming languages community for informal virtual discussions.
-- [WICarch SIGARCH](https://www.sigarch.org/wicarch){:target="_blank"} \| Community for women studying and working in the field of computer architecture. 
-- [CASA DEI book club](http://comparchsa.org){:target="_blank"} \| Summer DEI reading group.
-
-
-<br>
-<i>Is something missing? We'd love to add it, reach out to us using the links below.</i>
+Is something missing? Email us at [comparchsa@gmail.com](mailto:comparchsa@gmail.com).

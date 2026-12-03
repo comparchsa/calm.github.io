@@ -5,9 +5,13 @@
 # To publish an announcement, add a new entry at the TOP of this list and set
 # `current: false` on the one it replaces.
 #
+# Past announcements stay in this file as a record. Write them in the past
+# tense and do not include old sign-up form links: those forms are closed.
+#
 # Fields
 #   date:   YYYY-MM-DD the announcement was posted
 #   cycle:  the program cycle it concerns, e.g. "2027-28" (optional)
+#   label:  how the cycle is shown on the Announcements page, e.g. "CALM 2027–2028"
 #   title:  one line
 #   body:   one or two short paragraphs (Markdown allowed)
 #   current: true for the announcement shown on the homepage
@@ -19,6 +23,7 @@
 
 - date: 2026-12-03
   cycle: "2027-28"
+  label: "CALM 2027–2028"
   title: "CALM 2027–2028: Sign-ups are open"
   body: >-
     Mentor and mentee sign-up forms for the CALM 2027–2028 mentorship cycle are
@@ -26,3 +31,50 @@
     welcoming both new and returning participants.
   current: true
   registration_cycle: "2027-28"
+
+# ----- Past announcements (dates are from the site's git history) -----------
+
+- date: 2026-08-04
+  cycle: "2026-27"
+  label: "CALM 2026–2027"
+  title: "Sign-ups for the 2026 program are closed"
+  body: >-
+    Sign-ups for the CALM 2026 year-long mentoring program closed. Information
+    about the next program was to be posted in late 2026.
+  current: false
+
+- date: 2023-11-08
+  cycle: "2023-24"
+  label: "CALM 2023–2024"
+  title: "Call for participation in the 2023–2024 program"
+  body: >-
+    Sign-ups for CALM's second term, for the 2023–2024 academic year, were open
+    until November 30, 2023. The [call for participation on the SIGARCH blog](https://www.sigarch.org/a-call-for-participation-in-the-2023-2024-computer-architecture-long-term-mentorship-program/)
+    describes the program and its first term.
+  current: false
+
+- date: 2022-06-20
+  label: "First year-long program"
+  title: "Mentee sign-ups open for the year-long program"
+  body: >-
+    After the six-month pilot, mentee sign-ups opened for CALM's first
+    year-long program, starting in summer 2022.
+  current: false
+
+- date: 2022-03-18
+  label: "Pilot program"
+  title: "Pilot program under way; mentors wanted"
+  body: >-
+    CALM was running a six-month pilot program, with a year-long program planned
+    for summer 2022. Mentor sign-ups were open; new mentees were not being
+    accepted at the time.
+  current: false
+
+- date: 2021-12-22
+  label: "Pilot program"
+  title: "We are looking for mentors"
+  body: >-
+    CALM invited mentors and mentees to register their interest. The committee
+    was gauging interest from the community and hoped to match a small initial
+    cohort of mentees by the beginning of 2022.
+  current: false

@@ -433,6 +433,7 @@ details {
   margin: 0;
 }
 details + details { border-top: 0; }
+details + p { margin-top: 1.25em; }
 summary {
   cursor: pointer;
   padding: 0.6em 0.9em;
@@ -488,7 +489,7 @@ details > div {
 .directory-photo {
   flex: none;
   width: 120px;
-  height: 150px;
+  height: 160px;
   object-fit: cover;
   background: var(--surface-grey);
 }
@@ -505,6 +506,26 @@ details > div {
 }
 .name-list li { margin: 0; padding: 0.15em 0; break-inside: avoid; }
 .name-years { color: var(--muted); font-size: var(--size-small); }
+
+/* Announcements page and archive notes */
+.archive-note {
+  font-size: var(--size-small);
+  color: var(--muted);
+  border-left: 3px solid var(--border);
+  padding-left: 0.75em;
+}
+.news-list { list-style: none; padding: 0; margin: 0; }
+.news-item { margin: 0; padding: 0.9em 0; border-bottom: 1px solid var(--rule); }
+.news-item:last-child { border-bottom: 0; }
+.news-item h3 { margin: 0.1em 0 0.3em; }
+.news-item p { margin: 0 0 0.4em; }
+.news-meta { font-size: var(--size-small); color: var(--muted); }
+
+/* Resources page (data in _data/resources.yml) */
+.resource-list { list-style: none; padding: 0; margin: 0 0 1.25em; }
+.resource-list li { margin: 0 0 0.85em; }
+.resource-name { font-weight: 700; }
+.resource-note { font-size: var(--size-small); color: var(--muted); }
 
 /* Event pages */
 .event-header { margin-bottom: 1em; }
